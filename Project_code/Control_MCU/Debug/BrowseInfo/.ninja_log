@@ -1,0 +1,90 @@
+# ninja log v6
+1	148	7851290833041139	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/main.c.json	cb89225824a9c60b
+149	195	7851290834541427	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/compile_commands.json	e725fc9ec203cf5b
+20	176	7851296827114339	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/buzzer.c.json	3f0f7d0023cfafaf
+177	340	7851296828664194	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/eeprom.c.json	3a36508a5ac28d29
+340	488	7851296830312159	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/main.c.json	2be497e3a8e3af5e
+490	615	7851296831832431	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/motor.c.json	c4cdfd074f28ddd6
+616	757	7851296833079719	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/timer.c.json	5416af67928154c6
+758	889	7851296834409201	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/uart.c.json	c6155c624a079ebb
+889	1075	7851296835811452	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/utils.c.json	f2b19b530d7ce25b
+1076	1132	7851296837665403	C:/Users/pc/Downloads/embeded/project/Project_code/Control_MCU/Debug/BrowseInfo/compile_commands.json	1dfe3daf9c226271
+37	158	7853652730000000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/main.xcl	7bc6aa74c80eddeb
+1	210	7853652730000000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/eeprom.xcl	4a212bf2e3e24ec6
+41	221	7853652730000000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/buzzer.xcl	3dc963e12cf91f32
+44	228	7853652730000000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/motor.xcl	5a6ed0dfb647137b
+51	235	7853652730000000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.xcl	5ff011143d126bf5
+47	242	7853652730000000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/uart.xcl	1116a998e5d956bd
+215	300	7853652730000000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/timer.xcl	c8f3e524c2a31335
+226	405	7853652733955364	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/buzzer.pbi	84476f05dbc9aa16
+240	415	7853652733965012	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+306	457	7853652733975060	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/timer.pbi	eb9314ae1f1b0736
+232	463	7853652733985060	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/eeprom.pbi	5cb1e4bc4cecace3
+247	466	7853652733994935	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/uart.pbi	b0d017e2a6ac6646
+166	469	7853652734044817	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/main.pbi	1c2f89f9fb5d4aaf
+420	485	7853652734782827	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+411	494	7853652734852641	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/motor.pbi	a9cea57f15296514
+472	531	7853652735241600	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part0.pbi	39520852219b1fa8
+497	555	7853652735480962	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part1.pbi	4a555d6742e61bb7
+560	618	7853652736109279	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+622	1370	7853652743423019	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+6	50	7853653498027299	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	e4e8c9e92cc617f4
+0	56	7853653498087154	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part1.pbi	44a03a0d45e469aa
+3	61	7853653498107111	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part0.pbi	5fb460ca8262aff0
+65	117	7853653498695861	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+122	774	7853653505060076	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+6	38	7853653884631235	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+1	61	7853653884860620	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part1.pbi	4a555d6742e61bb7
+4	74	7853653884990616	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part0.pbi	39520852219b1fa8
+78	131	7853653885559069	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+137	778	7853653891834436	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	66	7853654294688589	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+69	97	7853654295017707	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+100	153	7853654295576213	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+158	800	7853654301853791	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	72	7853654604208000	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+76	106	7853654604557063	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+110	172	7853654605215295	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+178	860	7853654611808445	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	77	7853654713434465	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+80	108	7853654713763582	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+111	167	7853654714342048	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+172	823	7853654720723318	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	68	7853654872356590	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+72	102	7853654872705647	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+105	161	7853654873294084	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+165	828	7853654879764604	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+0	72	7853655835144599	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+75	105	7853655835483695	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+108	165	7853655836082100	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+169	853	7853655842731010	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	68	7853656892702318	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+71	102	7853656893036477	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+106	163	7853656893654819	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+168	822	7853656900058507	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	40	7853658258696101	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	93a62a7702f56f2f
+44	710	7853658265206886	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+0	58	7853658507127638	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+62	722	7853658513570862	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	67	7853658715587670	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+70	98	7853658715906820	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+101	155	7853658716475831	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+161	823	7853658722950045	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+0	92	7853659427635663	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/buzzer.pbi	84476f05dbc9aa16
+3	106	7853659427770400	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+6	113	7853659427770400	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/motor.pbi	a9cea57f15296514
+9	118	7853659427770400	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/timer.pbi	eb9314ae1f1b0736
+110	156	7853659428298976	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+95	175	7853659428508414	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part0.pbi	39520852219b1fa8
+122	201	7853659428762801	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part1.pbi	4a555d6742e61bb7
+206	267	7853659429431015	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+272	936	7853659435919238	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496
+1	79	7853659537449573	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/buzzer.pbi	84476f05dbc9aa16
+4	86	7853659537519391	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/motor.pbi	a9cea57f15296514
+9	94	7853659537599191	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/timer.pbi	eb9314ae1f1b0736
+6	99	7853659537649047	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/utils.pbi	d7eb648f6cb12138
+103	132	7853659537998107	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part2.pbi	56663fdbe8662927
+83	144	7853659538117788	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part0.pbi	39520852219b1fa8
+97	154	7853659538227496	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU_part1.pbi	4a555d6742e61bb7
+158	212	7853659538795979	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbd	1f90e6401835ce74
+217	850	7853659544968632	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/Control_MCU/Debug/BrowseInfo/Control_MCU.pbw	7fa3698ac53a3496

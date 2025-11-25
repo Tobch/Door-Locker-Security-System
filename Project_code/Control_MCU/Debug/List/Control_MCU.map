@@ -1,0 +1,237 @@
+###############################################################################
+#
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  20/Nov/2025  21:04:13
+# Copyright 2007-2021 IAR Systems AB.
+#
+#    Output file  =
+#        D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final version
+#        of the project\Project_code\Control_MCU\Debug\Exe\Control_MCU.out
+#    Map file     =
+#        D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final version
+#        of the project\Project_code\Control_MCU\Debug\List\Control_MCU.map
+#    Command line =
+#        -f "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the
+#        project\Project_code\Control_MCU\Debug\List\Control_MCU.map.rsp"
+#        ("D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the project\Project_code\Control_MCU\Debug\Obj\buzzer.o"
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the project\Project_code\Control_MCU\Debug\Obj\eeprom.o"
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the project\Project_code\Control_MCU\Debug\Obj\main.o"
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the project\Project_code\Control_MCU\Debug\Obj\motor.o"
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the project\Project_code\Control_MCU\Debug\Obj\timer.o"
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the project\Project_code\Control_MCU\Debug\Obj\uart.o"
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the project\Project_code\Control_MCU\Debug\Obj\utils.o"
+#        --no_out_extension -o "D:\asu\Fall 2025\CSE211 Introduction to
+#        Embedded Systems\Final version of the
+#        project\Project_code\Control_MCU\Debug\Exe\Control_MCU.out" --map
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
+#        version of the
+#        project\Project_code\Control_MCU\Debug\List\Control_MCU.map" --config
+#        "D:\asu\Fall 2025\CSE211 Introduction to Embedded
+#        Systems\application\arm\CONFIG\generic_cortex.icf" --semihosting
+#        --entry __iar_program_start --vfe --text_out locale)
+#
+###############################################################################
+
+*******************************************************************************
+*** RUNTIME MODEL ATTRIBUTES
+***
+
+CppFlavor       = *
+__SystemLibrary = DLib
+__dlib_version  = 6
+
+
+*******************************************************************************
+*** HEAP SELECTION
+***
+
+The basic heap was selected because no calls to memory allocation
+functions were found in the application outside of system library
+functions, and there are calls to deallocation functions in the
+application.
+
+
+*******************************************************************************
+*** PLACEMENT SUMMARY
+***
+
+"A0":  place at address 0x0 { ro section .intvec };
+"P1":  place in [from 0x0 to 0x7'ffff] { ro };
+define block CSTACK with size = 1K, alignment = 8 { };
+define block PROC_STACK with size = 0, alignment = 8 { };
+define block HEAP with size = 2K, alignment = 8 { };
+"P2":  place in [from 0x2000'0000 to 0x2000'ffff] {
+          rw, block CSTACK, block PROC_STACK, block HEAP };
+initialize by copy { rw };
+
+  Section            Kind         Address   Size  Object
+  -------            ----         -------   ----  ------
+"A0":                                       0x40
+  .intvec            ro code          0x0   0x40  vector_table_M.o [3]
+                                   - 0x40   0x40
+
+"P1":                                      0x3b0
+  .text              ro code         0x40   0xd8  uart.o [1]
+  .text              ro code        0x118   0xc0  motor.o [1]
+  .text              ro code        0x1d8   0x90  main.o [1]
+  .text              ro code        0x268   0x30  timer.o [1]
+  .text              ro code        0x298   0x80  buzzer.o [1]
+  .text              ro code        0x318   0x2a  copy_init3.o [3]
+  .text              ro code        0x342    0x2  vectortrap_M.o [3]
+  .text              ro code        0x344   0x28  data_init.o [3]
+  .iar.init_table    const          0x36c   0x14  - Linker created -
+  .text              ro code        0x380   0x1e  cmain.o [3]
+  .text              ro code        0x39e    0x4  low_level_init.o [2]
+  .text              ro code        0x3a2    0x4  exit.o [2]
+  .text              ro code        0x3a8    0xa  cexit.o [3]
+  .text              ro code        0x3b4   0x14  exit.o [4]
+  .text              ro code        0x3c8   0x1c  cstartup_M.o [3]
+  Initializer bytes  const          0x3e4    0xc  <for P2-1>
+  .rodata            const          0x3f0    0x0  copy_init3.o [3]
+                                  - 0x3f0  0x3b0
+
+"P2", part 1 of 2:                           0xc
+  P2-1                        0x2000'0000    0xa  <Init block>
+    .data            inited   0x2000'0000    0x8  main.o [1]
+    .data            inited   0x2000'0008    0x1  main.o [1]
+    .bss             inited   0x2000'0009    0x1  main.o [1]
+                            - 0x2000'000a    0xa
+
+"P2", part 2 of 2:                         0x400
+  CSTACK                      0x2000'0010  0x400  <Block>
+    CSTACK           uninit   0x2000'0010  0x400  <Block tail>
+                            - 0x2000'0410  0x400
+
+Unused ranges:
+
+         From           To      Size
+         ----           --      ----
+        0x3f0     0x7'ffff  0x7'fc10
+  0x2000'000c  0x2000'000f       0x4
+  0x2000'0410  0x2000'ffff    0xfbf0
+
+
+*******************************************************************************
+*** INIT TABLE
+***
+
+          Address      Size
+          -------      ----
+Copy (__iar_copy_init3)
+    1 source range, total size 0xc (120% of destination):
+                0x3e4   0xc
+    1 destination range, total size 0xa:
+          0x2000'0000   0xa
+
+
+
+*******************************************************************************
+*** MODULE SUMMARY
+***
+
+    Module            ro code  ro data  rw data
+    ------            -------  -------  -------
+command line/config:
+    -------------------------------------------
+    Total:
+
+D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final version of the project\Project_code\Control_MCU\Debug\Obj: [1]
+    buzzer.o              128
+    main.o                144       10       10
+    motor.o               192
+    timer.o                48
+    uart.o                216
+    -------------------------------------------
+    Total:                728       10       10
+
+dl7M_tln.a: [2]
+    exit.o                  4
+    low_level_init.o        4
+    -------------------------------------------
+    Total:                  8
+
+rt7M_tl.a: [3]
+    cexit.o                10
+    cmain.o                30
+    copy_init3.o           42
+    cstartup_M.o           28
+    data_init.o            40
+    vector_table_M.o       64
+    vectortrap_M.o          2
+    -------------------------------------------
+    Total:                216
+
+shb_l.a: [4]
+    exit.o                 20
+    -------------------------------------------
+    Total:                 20
+
+    Gaps                    4
+    Linker created                  22    1'024
+-----------------------------------------------
+    Grand Total:          976       32    1'034
+
+
+*******************************************************************************
+*** ENTRY LIST
+***
+
+Entry                       Address  Size  Type      Object
+-----                       -------  ----  ----      ------
+.iar.init_table$$Base         0x36c         --   Gb  - Linker created -
+.iar.init_table$$Limit        0x380         --   Gb  - Linker created -
+?main                         0x381        Code  Gb  cmain.o [3]
+BusFault_Handler              0x343        Code  Wk  vectortrap_M.o [3]
+Buzzer_Init                   0x299  0x5e  Code  Gb  buzzer.o [1]
+CSTACK$$Base            0x2000'0010         --   Gb  - Linker created -
+CSTACK$$Limit           0x2000'0410         --   Gb  - Linker created -
+DebugMon_Handler              0x343        Code  Wk  vectortrap_M.o [3]
+HardFault_Handler             0x343        Code  Wk  vectortrap_M.o [3]
+Load_Config_From_EEPROM
+                              0x21f  0x34  Code  Gb  main.o [1]
+MemManage_Handler             0x343        Code  Wk  vectortrap_M.o [3]
+Motor_Init                    0x119  0x96  Code  Gb  motor.o [1]
+NMI_Handler                   0x343        Code  Wk  vectortrap_M.o [3]
+PendSV_Handler                0x343        Code  Wk  vectortrap_M.o [3]
+Region$$Table$$Base           0x36c         --   Gb  - Linker created -
+Region$$Table$$Limit          0x380         --   Gb  - Linker created -
+SVC_Handler                   0x343        Code  Wk  vectortrap_M.o [3]
+SysTick_Handler               0x343        Code  Wk  vectortrap_M.o [3]
+System_Init                   0x1ed  0x32  Code  Gb  main.o [1]
+Timer_Init                    0x269  0x20  Code  Gb  timer.o [1]
+UART_Init                      0x41  0x9e  Code  Gb  uart.o [1]
+UsageFault_Handler            0x343        Code  Wk  vectortrap_M.o [3]
+__cmain                       0x381        Code  Gb  cmain.o [3]
+__exit                        0x3b5  0x14  Code  Gb  exit.o [4]
+__iar_copy_init3              0x319  0x2a  Code  Gb  copy_init3.o [3]
+__iar_data_init3              0x345  0x28  Code  Gb  data_init.o [3]
+__iar_program_start           0x3c9        Code  Gb  cstartup_M.o [3]
+__low_level_init              0x39f   0x4  Code  Gb  low_level_init.o [2]
+__vector_table                  0x0        Data  Gb  vector_table_M.o [3]
+_call_main                    0x38d        Code  Gb  cmain.o [3]
+_exit                         0x3a9        Code  Gb  cexit.o [3]
+exit                          0x3a3   0x4  Code  Gb  exit.o [2]
+main                          0x1d9  0x14  Code  Gb  main.o [1]
+saved_password          0x2000'0000   0x8  Data  Gb  main.o [1]
+system_ready            0x2000'0009   0x1  Data  Gb  main.o [1]
+timeout_sec             0x2000'0008   0x1  Data  Gb  main.o [1]
+
+
+[1] = D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final version of the project\Project_code\Control_MCU\Debug\Obj
+[2] = dl7M_tln.a
+[3] = rt7M_tl.a
+[4] = shb_l.a
+
+    976 bytes of readonly  code memory
+     32 bytes of readonly  data memory
+  1'034 bytes of readwrite data memory
+
+Errors: none
+Warnings: none
