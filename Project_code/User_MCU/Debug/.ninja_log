@@ -1,0 +1,20 @@
+# ninja log v5
+166	275	7853660902763189	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/utils.o	1d584e5da7c5d042
+131	239	7853686381988485	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/timer.o	cf5a4f75680db8f5
+6	183	7853686381320265	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/main.o	fcb01c7cf1cee2fe
+21	122	7853686380731840	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/rgb.o	3808e073ec2760b9
+1	135	7853686380721868	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/keypad.o	de35457962f03382
+12	154	7853686380811624	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/adc.o	e55ee96a9612864e
+9	162	7853686380861494	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/lcd.o	c9765e78cdf092e4
+16	168	7853686380911363	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/uart.o	d4e8c9469eecb4cf
+245	310	7853686382746449	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Exe/User_MCU.out	56258033e1433a55
+245	310	7853686382746449	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/List/User_MCU.map	56258033e1433a55
+1	118	7853686553784389	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/keypad.o	de35457962f03382
+12	130	7853686553774417	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/adc.o	e55ee96a9612864e
+15	153	7853686553904082	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/rgb.o	3808e073ec2760b9
+19	160	7853686554063649	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/uart.o	d4e8c9469eecb4cf
+7	168	7853686554173355	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/lcd.o	c9765e78cdf092e4
+4	185	7853686554472553	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/main.o	fcb01c7cf1cee2fe
+126	239	7853686555041029	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Obj/timer.o	cf5a4f75680db8f5
+245	308	7853686555769083	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/Exe/User_MCU.out	56258033e1433a55
+245	308	7853686555769083	D:/asu/Fall 2025/CSE211 Introduction to Embedded Systems/Final version of the project/Project_code/User_MCU/Debug/List/User_MCU.map	56258033e1433a55
