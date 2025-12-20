@@ -6,5 +6,5 @@ void RGB_Init(void) {
     GPIO_PORTF_DEN_R |= 0x0E;
 }
 void RGB_Set(uint8_t mask) {
-    GPIO_PORTF_DATA_R = (GPIO_PORTF_DATA_R & ~0x0E) | (mask << 1);
+    GPIO_PORTF_DATA_R = (GPIO_PORTF_DATA_R & ~0x0E) | mask ;
 }

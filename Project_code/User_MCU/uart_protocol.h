@@ -13,7 +13,6 @@
 #define CMD_WRONG_PASS      0x06  // C→H: Wrong password (attempt X/3)
 #define CMD_OK              0x07  // C→H: Operation success
 #define CMD_ERROR           0x08  // C→H: General error
-
 #define EOT                 0xFF  // End of Transmission
 
 /* User → Control */
