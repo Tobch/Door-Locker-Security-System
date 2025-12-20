@@ -4,6 +4,9 @@
         <path>$WS_DIR$\Control_MCU\Control_MCU.ewp</path>
     </project>
     <project>
+        <path>$WS_DIR$\Testing\main.ewp</path>
+    </project>
+    <project>
         <path>$WS_DIR$\User_MCU\User_MCU.ewp</path>
     </project>
     <batchBuild />

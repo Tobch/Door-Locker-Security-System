@@ -2854,6 +2854,9 @@
         <name>$PROJ_DIR$\motor.c</name>
     </file>
     <file>
+        <name>$PROJ_DIR$\startup_ewarm.c</name>
+    </file>
+    <file>
         <name>$PROJ_DIR$\timer.c</name>
     </file>
     <file>

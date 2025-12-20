@@ -12,14 +12,14 @@
 #define CMD_LOCKOUT         0x05  // C→H: Enter lockout
 #define CMD_WRONG_PASS      0x06  // C→H: Wrong password (attempt X/3)
 #define CMD_OK              0x07  // C→H: Operation success
-#define CMD_ERROR           0x08  // C→H: General error
-
+#define CMD_ERROR           0x08  // C→H: General error 
 #define EOT                 0xFF  // End of Transmission
 
 /* User → Control */
 void Send_CheckPassword(const char* pw);        // 5 digits
 void Send_SetPassword(const char* pw);          // Initial setup
 void Send_SaveTimeout(uint8_t seconds);         // 5–30
+ 
 
 /* Control → User */
 void Send_Unlock(void);
