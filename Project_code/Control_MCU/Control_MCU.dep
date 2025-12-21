@@ -15,6 +15,7 @@
             <file>$TOOLKIT_DIR$\inc\c\yvals.h</file>
             <file>$PROJ_DIR$\timer.c</file>
             <file>$PROJ_DIR$\tm4c123gh6pm.h</file>
+            <file>$TOOLKIT_DIR$\lib\shb_l.a</file>
             <file>$TOOLKIT_DIR$\inc\c\stdint.h</file>
             <file>$PROJ_DIR$\Debug\Obj\eeprom.o</file>
             <file>$TOOLKIT_DIR$\inc\c\stdbool.h</file>
@@ -25,14 +26,21 @@
             <file>$PROJ_DIR$\uart.h</file>
             <file>$PROJ_DIR$\buzzer.h</file>
             <file>$PROJ_DIR$\eeprom.c</file>
+            <file>$TOOLKIT_DIR$\lib\dl7M_tln.a</file>
             <file>$PROJ_DIR$\startup_ewarm.c</file>
             <file>$PROJ_DIR$\Debug\Obj\uart.o</file>
+            <file>$TOOLKIT_DIR$\lib\m7M_tls.a</file>
             <file>$PROJ_DIR$\main.c</file>
+            <file>$PROJ_DIR$\Debug\Obj\utils.o</file>
+            <file>$PROJ_DIR$\Debug\Exe\Control_MCU.out</file>
             <file>$PROJ_DIR$\uart_protocol.h</file>
             <file>$TOOLKIT_DIR$\inc\c\ycheck.h</file>
             <file>$PROJ_DIR$\buzzer.c</file>
             <file>$PROJ_DIR$\hw_types.h</file>
+            <file>$TOOLKIT_DIR$\config\linker\TexasInstruments\TM4C123GH6.icf</file>
             <file>$TOOLKIT_DIR$\inc\c\DLib_Product.h</file>
+            <file>$TOOLKIT_DIR$\lib\rt7M_tl.a</file>
+            <file>$PROJ_DIR$\Debug\List\Control_MCU.map</file>
             <file>$TOOLKIT_DIR$\inc\c\DLib_Config_Normal.h</file>
             <file>$PROJ_DIR$\hw_nvic.h</file>
             <file>$PROJ_DIR$\timer.h</file>
@@ -42,6 +50,15 @@
             <file>$PROJ_DIR$\utils.h</file>
             <file>$PROJ_DIR$\Debug\Obj\timer.o</file>
         </outputs>
+        <file>
+            <name>[ROOT_NODE]</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 27 35</file>
+                </tool>
+            </outputs>
+        </file>
         <file>
             <name>$PROJ_DIR$\motor.c</name>
             <outputs>
@@ -53,7 +70,7 @@
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 13 9 34 28 14 27 10 24 7</file>
+                    <file> 14 9 42 36 15 33 11 29 7</file>
                 </tool>
             </inputs>
         </file>
@@ -62,13 +79,13 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 35</file>
+                    <file> 43</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 30 9 34 28 14 27 10 24 7</file>
+                    <file> 38 9 42 36 15 33 11 29 7</file>
                 </tool>
             </inputs>
         </file>
@@ -77,13 +94,13 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 21</file>
+                    <file> 23</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 9 17 23 28 14 27 10 24 7</file>
+                    <file> 9 18 28 36 15 33 11 29 7</file>
                 </tool>
             </inputs>
         </file>
@@ -92,13 +109,13 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 11</file>
+                    <file> 12</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 32 9 34 28 14 27 12 6 10 24 31 7</file>
+                    <file> 40 9 42 36 15 33 13 6 11 29 39 7</file>
                 </tool>
             </inputs>
         </file>
@@ -113,7 +130,7 @@
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 29 26 28 14 27 10 24 7</file>
+                    <file> 37 31 36 15 33 11 29 7</file>
                 </tool>
             </inputs>
         </file>
@@ -122,13 +139,28 @@
             <outputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 15</file>
+                    <file> 16</file>
                 </tool>
             </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 18 32 13 30 9 17 23 34 28 14 27 0 12 10 1 24 31 7</file>
+                    <file> 19 40 14 38 9 18 28 42 36 15 33 0 13 11 1 29 39 7</file>
+                </tool>
+            </inputs>
+        </file>
+        <file>
+            <name>$PROJ_DIR$\Debug\Exe\Control_MCU.out</name>
+            <outputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 35</file>
+                </tool>
+            </outputs>
+            <inputs>
+                <tool>
+                    <name>ILINK</name>
+                    <file> 2 12 16 3 4 43 23 26 32 21 24 34 10</file>
                 </tool>
             </inputs>
         </file>
@@ -143,16 +175,22 @@
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 18 9 34 28 14 27 10 24 7</file>
+                    <file> 19 9 42 36 15 33 11 29 7</file>
                 </tool>
             </inputs>
         </file>
         <file>
             <name>$PROJ_DIR$\utils.c</name>
+            <outputs>
+                <tool>
+                    <name>ICCARM</name>
+                    <file> 26</file>
+                </tool>
+            </outputs>
             <inputs>
                 <tool>
                     <name>ICCARM</name>
-                    <file> 34 28 14 27 10 24 7</file>
+                    <file> 9 42 36 15 33 11 29 7</file>
                 </tool>
             </inputs>
         </file>
