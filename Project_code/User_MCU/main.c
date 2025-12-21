@@ -98,23 +98,22 @@ static void copy_rx_message(void) {
     rx_ready = false;
 }
 /* ====== UART INTERRUPT HANDLER ====== */
-void UART3_Handler(void) {
+void UART2_Handler(void) {          // Changed from UART3_Handler
     uint8_t b = UART_ReceiveByte();
    
     if (b == EOT) {
-        if (rx_temp_index < RX_BUF_SIZE) {
-            rx_temp_buf[rx_temp_index++] = b;
-        }
+        // EOT received - message complete, don't store EOT in buffer
         rx_ready = true;
     } else {
-        if (rx_temp_index < RX_BUF_SIZE) {
+        if (rx_temp_index < RX_BUF_SIZE - 1) {
             rx_temp_buf[rx_temp_index++] = b;
         } else {
+            // Buffer overflow - reset
             rx_temp_index = 0;
         }
     }
    
-    UART3_ICR_R = 0x10; // clear RX interrupt flag
+    UART2_ICR_R = 0x10;              // clear RX interrupt flag (was UART3_ICR_R)
 }
 /* ====== HANDLE CONTROL MESSAGES ====== */
 static void handle_control_message(void) {
@@ -249,14 +248,19 @@ static void system_init(void) {
     RGB_Init();
    
     // Enable UART RX interrupt
-    UART3_IM_R |= 0x10; // RX IM (RXIM)
-    NVIC_EN1_R |= (1 << 27); // Enable UART3 interrupt (IRQ23)
+    UART2_IM_R |= 0x10;              // RX IM (RXIM) (was UART3_IM_R)
+    NVIC_EN1_R |= (1 << 17);         // Enable UART2 interrupt - IRQ 49, bit 17 in EN0 (was NVIC_EN1_R bit 27)
    
     // Enable global interrupts
     __asm(" CPSIE I");
 }
 /* ====== PASSWORD CONFIRMATION STATE ====== */
 static void handle_setup_password(void) {
+    // If already waiting for response, don't do anything
+    if (awaiting == AWAIT_SET_PASS) {
+        return;
+    }
+    
     char pass1[6], pass2[6];
    
     LCD_Clear();

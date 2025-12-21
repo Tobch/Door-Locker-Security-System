@@ -2842,12 +2842,18 @@
         </settings>
     </configuration>
     <file>
-        <name>$PROJ_DIR$\dio.c</name>
-    </file>
-    <file>
-        <name>$PROJ_DIR$\keypad.c</name>
+        <name>$PROJ_DIR$\buzzer.c</name>
     </file>
     <file>
         <name>$PROJ_DIR$\main.c</name>
+    </file>
+    <file>
+        <name>$PROJ_DIR$\motor.c</name>
+    </file>
+    <file>
+        <name>$PROJ_DIR$\uart.c</name>
+    </file>
+    <file>
+        <name>$PROJ_DIR$\utils.c</name>
     </file>
 </project>

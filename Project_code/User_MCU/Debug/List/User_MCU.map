@@ -1,6 +1,6 @@
 ###############################################################################
 #
-# IAR ELF Linker V9.10.1.308/W64 for ARM                  19/Dec/2025  13:15:11
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  21/Dec/2025  19:56:51
 # Copyright 2007-2021 IAR Systems AB.
 #
 #    Output file  =
@@ -12,7 +12,7 @@
 #    Command line =
 #        -f "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
 #        version of the
-#        project\Project_code\User_MCU\Debug\List\User_MCU.map.rsp"
+#        project\Project_code\User_MCU\Debug\Exe\User_MCU.out.rsp"
 #        ("D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
 #        version of the project\Project_code\User_MCU\Debug\Obj\adc.o"
 #        "D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final
@@ -80,64 +80,64 @@ initialize by copy { rw };
   .intvec            const            0x0   0x26c  startup_ewarm.o [1]
                                   - 0x26c   0x26c
 
-"P1":                                      0x1452
-  .text              ro code        0x26c   0x908  main.o [1]
-  .text              ro code        0xb74   0x19a  lcd.o [1]
-  .text              ro code        0xd0e    0x3a  packbits_init_single.o [4]
-  .text              ro code        0xd48    0x66  ABImemset.o [4]
-  .text              ro code        0xdae     0xa  xsprout.o [2]
-  .text              ro code        0xdb8    0x58  utils.o [1]
-  .text              ro code        0xe10   0x140  keypad.o [1]
-  .text              ro code        0xf50    0x76  ABImemcpy_unaligned.o [4]
-  .text              ro code        0xfc8   0x15a  uart.o [1]
-  .text              ro code       0x1124    0x38  rgb.o [1]
-  .text              ro code       0x115c    0x40  sprintf.o [2]
-  .text              ro code       0x119c    0xa0  adc.o [1]
-  .text              ro code       0x123c    0x28  strncmp.o [2]
-  .text              ro code       0x1264    0x6c  strncpy_unaligned.o [4]
-  .text              ro code       0x12d0   0x136  xprintftiny.o [2]
-  .text              ro code       0x1408    0x36  strlen.o [4]
-  .text              ro code       0x1440    0x28  data_init.o [4]
-  .text              ro code       0x1468    0x22  fpinit_M.o [3]
-  .iar.init_table    const         0x148c    0x10  - Linker created -
-  .text              ro code       0x149c    0x1e  startup_ewarm.o [1]
-  .text              ro code       0x14bc    0x1c  cstartup_M.o [4]
-  .text              ro code       0x14d8    0x1e  cmain.o [4]
-  .text              ro code       0x14f6     0x4  low_level_init.o [2]
-  .text              ro code       0x14fa     0x4  exit.o [2]
-  .text              ro code       0x1500     0xa  cexit.o [4]
-  .text              ro code       0x150c    0x14  exit.o [5]
-  .rodata            const         0x1520    0x14  main.o [1]
-  .rodata            const         0x1534    0x10  keypad.o [1]
-  .rodata            const         0x1544    0x10  main.o [1]
-  .rodata            const         0x1554    0x10  main.o [1]
-  .rodata            const         0x1564    0x10  main.o [1]
-  .rodata            const         0x1574    0x10  main.o [1]
-  .rodata            const         0x1584    0x10  main.o [1]
-  .rodata            const         0x1594    0x10  main.o [1]
-  .rodata            const         0x15a4    0x10  main.o [1]
-  .rodata            const         0x15b4    0x10  main.o [1]
-  .rodata            const         0x15c4    0x10  main.o [1]
-  .rodata            const         0x15d4    0x10  main.o [1]
-  .rodata            const         0x15e4    0x10  main.o [1]
-  .rodata            const         0x15f4    0x10  main.o [1]
-  .rodata            const         0x1604    0x10  main.o [1]
-  .rodata            const         0x1614    0x10  main.o [1]
-  .rodata            const         0x1624    0x10  main.o [1]
-  .rodata            const         0x1634    0x10  main.o [1]
-  .rodata            const         0x1644     0xc  main.o [1]
-  .rodata            const         0x1650     0xc  main.o [1]
-  .rodata            const         0x165c     0xc  main.o [1]
-  .rodata            const         0x1668     0xc  main.o [1]
-  .rodata            const         0x1674     0xc  main.o [1]
-  .rodata            const         0x1680     0xc  main.o [1]
-  .rodata            const         0x168c     0xc  main.o [1]
-  .rodata            const         0x1698     0xc  main.o [1]
-  .rodata            const         0x16a4     0xc  main.o [1]
-  .rodata            const         0x16b0     0x8  main.o [1]
-  .rodata            const         0x16b8     0x0  packbits_init_single.o [4]
-  Initializer bytes  const         0x16b8     0x6  <for P2-1>
-                                 - 0x16be  0x1452
+"P1":                                      0x1456
+  .text              ro code        0x26c   0x90c  main.o [1]
+  .text              ro code        0xb78   0x19a  lcd.o [1]
+  .text              ro code        0xd12    0x3a  packbits_init_single.o [4]
+  .text              ro code        0xd4c    0x66  ABImemset.o [4]
+  .text              ro code        0xdb2     0xa  xsprout.o [2]
+  .text              ro code        0xdbc   0x140  keypad.o [1]
+  .text              ro code        0xefc    0x58  utils.o [1]
+  .text              ro code        0xf54    0x76  ABImemcpy_unaligned.o [4]
+  .text              ro code        0xfcc   0x15a  uart.o [1]
+  .text              ro code       0x1128    0x38  rgb.o [1]
+  .text              ro code       0x1160    0x40  sprintf.o [2]
+  .text              ro code       0x11a0    0xa0  adc.o [1]
+  .text              ro code       0x1240    0x28  strncmp.o [2]
+  .text              ro code       0x1268    0x6c  strncpy_unaligned.o [4]
+  .text              ro code       0x12d4   0x136  xprintftiny.o [2]
+  .text              ro code       0x140c    0x36  strlen.o [4]
+  .text              ro code       0x1444    0x28  data_init.o [4]
+  .text              ro code       0x146c    0x22  fpinit_M.o [3]
+  .iar.init_table    const         0x1490    0x10  - Linker created -
+  .text              ro code       0x14a0    0x1e  startup_ewarm.o [1]
+  .text              ro code       0x14c0    0x1c  cstartup_M.o [4]
+  .text              ro code       0x14dc    0x1e  cmain.o [4]
+  .text              ro code       0x14fa     0x4  low_level_init.o [2]
+  .text              ro code       0x14fe     0x4  exit.o [2]
+  .text              ro code       0x1504     0xa  cexit.o [4]
+  .text              ro code       0x1510    0x14  exit.o [5]
+  .rodata            const         0x1524    0x14  main.o [1]
+  .rodata            const         0x1538    0x10  keypad.o [1]
+  .rodata            const         0x1548    0x10  main.o [1]
+  .rodata            const         0x1558    0x10  main.o [1]
+  .rodata            const         0x1568    0x10  main.o [1]
+  .rodata            const         0x1578    0x10  main.o [1]
+  .rodata            const         0x1588    0x10  main.o [1]
+  .rodata            const         0x1598    0x10  main.o [1]
+  .rodata            const         0x15a8    0x10  main.o [1]
+  .rodata            const         0x15b8    0x10  main.o [1]
+  .rodata            const         0x15c8    0x10  main.o [1]
+  .rodata            const         0x15d8    0x10  main.o [1]
+  .rodata            const         0x15e8    0x10  main.o [1]
+  .rodata            const         0x15f8    0x10  main.o [1]
+  .rodata            const         0x1608    0x10  main.o [1]
+  .rodata            const         0x1618    0x10  main.o [1]
+  .rodata            const         0x1628    0x10  main.o [1]
+  .rodata            const         0x1638    0x10  main.o [1]
+  .rodata            const         0x1648     0xc  main.o [1]
+  .rodata            const         0x1654     0xc  main.o [1]
+  .rodata            const         0x1660     0xc  main.o [1]
+  .rodata            const         0x166c     0xc  main.o [1]
+  .rodata            const         0x1678     0xc  main.o [1]
+  .rodata            const         0x1684     0xc  main.o [1]
+  .rodata            const         0x1690     0xc  main.o [1]
+  .rodata            const         0x169c     0xc  main.o [1]
+  .rodata            const         0x16a8     0xc  main.o [1]
+  .rodata            const         0x16b4     0x8  main.o [1]
+  .rodata            const         0x16bc     0x0  packbits_init_single.o [4]
+  Initializer bytes  const         0x16bc     0x6  <for P2-1>
+                                 - 0x16c2  0x1456
 
 "P2", part 1 of 2:                           0x2f
   P2-1                        0x2000'0000    0x2f  <Init block>
@@ -161,7 +161,7 @@ Unused ranges:
 
          From           To      Size
          ----           --      ----
-       0x16be     0x3'ffff  0x3'e942
+       0x16c2     0x3'ffff  0x3'e93e
   0x2000'002f  0x2000'002f       0x1
   0x2000'0230  0x2000'7fff    0x7dd0
 
@@ -174,7 +174,7 @@ Unused ranges:
           -------      ----
 Copy/packbits (__iar_packbits_init_single3)
     1 source range, total size 0x6 (12% of destination):
-               0x16b8   0x6
+               0x16bc   0x6
     1 destination range, total size 0x2f:
           0x2000'0000  0x2f
 
@@ -194,13 +194,13 @@ D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final version of the pr
     adc.o                       160
     keypad.o                    320       16
     lcd.o                       410
-    main.o                    2'312      397       47
+    main.o                    2'316      397       47
     rgb.o                        56
     startup_ewarm.o              30      620      512
     uart.o                      346
     utils.o                      88
     -------------------------------------------------
-    Total:                    3'722    1'033      559
+    Total:                    3'726    1'033      559
 
 dl7M_tln.a: [2]
     exit.o                        4
@@ -238,7 +238,7 @@ shb_l.a: [5]
     Gaps                         14        2
     Linker created                        17
 -----------------------------------------------------
-    Grand Total:              4'770    1'052      559
+    Grand Total:              4'774    1'052      559
 
 
 *******************************************************************************
@@ -247,78 +247,78 @@ shb_l.a: [5]
 
 Entry                       Address   Size  Type      Object
 -----                       -------   ----  ----      ------
-.iar.init_table$$Base        0x148c          --   Gb  - Linker created -
-.iar.init_table$$Limit       0x149c          --   Gb  - Linker created -
-?main                        0x14d9         Code  Gb  cmain.o [4]
-ADC_Init                     0x119d   0x56  Code  Gb  adc.o [1]
-ADC_Read                     0x11f3   0x1e  Code  Gb  adc.o [1]
-Delay_Init                    0xdb9   0x1c  Code  Gb  utils.o [1]
-Delay_ms                      0xdf9   0x18  Code  Gb  utils.o [1]
-Delay_us                      0xdd5   0x18  Code  Gb  utils.o [1]
-FaultISR                     0x14b7    0x2  Code  Lc  startup_ewarm.o [1]
-IntDefaultHandler            0x14b9    0x2  Code  Lc  startup_ewarm.o [1]
-Keypad_GetKey                 0xe8b   0x94  Code  Gb  keypad.o [1]
-Keypad_Init                   0xe11   0x7a  Code  Gb  keypad.o [1]
-LCD_Clear                     0xce9   0x10  Code  Gb  lcd.o [1]
-LCD_Command                   0xbf7   0x40  Code  Gb  lcd.o [1]
-LCD_Data                      0xc37   0x34  Code  Gb  lcd.o [1]
-LCD_Init                      0xc6b   0x64  Code  Gb  lcd.o [1]
-LCD_Print                     0xcf9   0x16  Code  Gb  lcd.o [1]
-LCD_Write4                    0xb75   0x5a  Code  Lc  lcd.o [1]
-NmiSR                        0x14b5    0x2  Code  Lc  startup_ewarm.o [1]
-RGB_Init                     0x1125   0x1a  Code  Gb  rgb.o [1]
-RGB_Set                      0x113f   0x12  Code  Gb  rgb.o [1]
-Region$$Table$$Base          0x148c          --   Gb  - Linker created -
-Region$$Table$$Limit         0x149c          --   Gb  - Linker created -
-ResetISR                     0x149d   0x14  Code  Gb  startup_ewarm.o [1]
-Send_CheckPassword           0x10bd   0x26  Code  Gb  uart.o [1]
-Send_SaveTimeout             0x1109   0x1a  Code  Gb  uart.o [1]
-Send_SetPassword             0x10e3   0x26  Code  Gb  uart.o [1]
-UART3_Handler                 0x36d   0x6c  Code  Gb  main.o [1]
-UART_Init                     0xfc9   0x92  Code  Gb  uart.o [1]
-UART_ReceiveByte             0x106b   0x10  Code  Gb  uart.o [1]
-UART_SendByte                0x105b   0x10  Code  Gb  uart.o [1]
-_PrintfTiny                  0x12e9  0x11e  Code  Gb  xprintftiny.o [2]
-_SProut                       0xdaf    0xa  Code  Gb  xsprout.o [2]
-__aeabi_memset                0xd49         Code  Gb  ABImemset.o [4]
-__cmain                      0x14d9         Code  Gb  cmain.o [4]
-__exit                       0x150d   0x14  Code  Gb  exit.o [5]
-__iar_Memset                  0xd49         Code  Gb  ABImemset.o [4]
-__iar_Memset_word             0xd51         Code  Gb  ABImemset.o [4]
-__iar_data_init3             0x1441   0x28  Code  Gb  data_init.o [4]
-__iar_init_vfp               0x1469         Code  Gb  fpinit_M.o [3]
+.iar.init_table$$Base        0x1490          --   Gb  - Linker created -
+.iar.init_table$$Limit       0x14a0          --   Gb  - Linker created -
+?main                        0x14dd         Code  Gb  cmain.o [4]
+ADC_Init                     0x11a1   0x56  Code  Gb  adc.o [1]
+ADC_Read                     0x11f7   0x1e  Code  Gb  adc.o [1]
+Delay_Init                    0xefd   0x1c  Code  Gb  utils.o [1]
+Delay_ms                      0xf3d   0x18  Code  Gb  utils.o [1]
+Delay_us                      0xf19   0x18  Code  Gb  utils.o [1]
+FaultISR                     0x14bb    0x2  Code  Lc  startup_ewarm.o [1]
+IntDefaultHandler            0x14bd    0x2  Code  Lc  startup_ewarm.o [1]
+Keypad_GetKey                 0xe37   0x94  Code  Gb  keypad.o [1]
+Keypad_Init                   0xdbd   0x7a  Code  Gb  keypad.o [1]
+LCD_Clear                     0xced   0x10  Code  Gb  lcd.o [1]
+LCD_Command                   0xbfb   0x40  Code  Gb  lcd.o [1]
+LCD_Data                      0xc3b   0x34  Code  Gb  lcd.o [1]
+LCD_Init                      0xc6f   0x64  Code  Gb  lcd.o [1]
+LCD_Print                     0xcfd   0x16  Code  Gb  lcd.o [1]
+LCD_Write4                    0xb79   0x5a  Code  Lc  lcd.o [1]
+NmiSR                        0x14b9    0x2  Code  Lc  startup_ewarm.o [1]
+RGB_Init                     0x1129   0x1a  Code  Gb  rgb.o [1]
+RGB_Set                      0x1143   0x12  Code  Gb  rgb.o [1]
+Region$$Table$$Base          0x1490          --   Gb  - Linker created -
+Region$$Table$$Limit         0x14a0          --   Gb  - Linker created -
+ResetISR                     0x14a1   0x14  Code  Gb  startup_ewarm.o [1]
+Send_CheckPassword           0x10c1   0x26  Code  Gb  uart.o [1]
+Send_SaveTimeout             0x110d   0x1a  Code  Gb  uart.o [1]
+Send_SetPassword             0x10e7   0x26  Code  Gb  uart.o [1]
+UART2_Handler                 0x385   0x4c  Code  Gb  main.o [1]
+UART_Init                     0xfcd   0x92  Code  Gb  uart.o [1]
+UART_ReceiveByte             0x106f   0x10  Code  Gb  uart.o [1]
+UART_SendByte                0x105f   0x10  Code  Gb  uart.o [1]
+_PrintfTiny                  0x12ed  0x11e  Code  Gb  xprintftiny.o [2]
+_SProut                       0xdb3    0xa  Code  Gb  xsprout.o [2]
+__aeabi_memset                0xd4d         Code  Gb  ABImemset.o [4]
+__cmain                      0x14dd         Code  Gb  cmain.o [4]
+__exit                       0x1511   0x14  Code  Gb  exit.o [5]
+__iar_Memset                  0xd4d         Code  Gb  ABImemset.o [4]
+__iar_Memset_word             0xd55         Code  Gb  ABImemset.o [4]
+__iar_data_init3             0x1445   0x28  Code  Gb  data_init.o [4]
+__iar_init_vfp               0x146d         Code  Gb  fpinit_M.o [3]
 __iar_packbits_init_single3
-                              0xd0f   0x3a  Code  Gb  packbits_init_single.o [4]
-__iar_program_start          0x14bd         Code  Gb  cstartup_M.o [4]
-__iar_unaligned_memcpy        0xf51         Code  Gb  ABImemcpy_unaligned.o [4]
+                              0xd13   0x3a  Code  Gb  packbits_init_single.o [4]
+__iar_program_start          0x14c1         Code  Gb  cstartup_M.o [4]
+__iar_unaligned_memcpy        0xf55         Code  Gb  ABImemcpy_unaligned.o [4]
 __iar_unaligned_memcpy4
-                              0xf71         Code  Gb  ABImemcpy_unaligned.o [4]
+                              0xf75         Code  Gb  ABImemcpy_unaligned.o [4]
 __iar_unaligned_memcpy8
-                              0xf71         Code  Gb  ABImemcpy_unaligned.o [4]
+                              0xf75         Code  Gb  ABImemcpy_unaligned.o [4]
 __iar_unaligned_strncpy
-                             0x1265         Code  Gb  strncpy_unaligned.o [4]
-__low_level_init             0x14f7    0x4  Code  Gb  low_level_init.o [2]
+                             0x1269         Code  Gb  strncpy_unaligned.o [4]
+__low_level_init             0x14fb    0x4  Code  Gb  low_level_init.o [2]
 __vector_table                  0x0  0x26c  Data  Gb  startup_ewarm.o [1]
-_call_main                   0x14e5         Code  Gb  cmain.o [4]
-_exit                        0x1501         Code  Gb  cexit.o [4]
-adc_to_timeout                0x309   0x14  Code  Lc  main.o [1]
+_call_main                   0x14e9         Code  Gb  cmain.o [4]
+_exit                        0x1505         Code  Gb  cexit.o [4]
+adc_to_timeout                0x321   0x14  Code  Lc  main.o [1]
 awaiting                0x2000'002e    0x1  Data  Lc  main.o [1]
-collect_password              0x2a5   0x64  Code  Lc  main.o [1]
-copy_rx_message               0x31d   0x50  Code  Lc  main.o [1]
-exit                         0x14fb    0x4  Code  Gb  exit.o [2]
-handle_change_new             0x889   0xb6  Code  Lc  main.o [1]
-handle_change_old             0x811   0x74  Code  Lc  main.o [1]
-handle_control_message        0x3d9  0x270  Code  Lc  main.o [1]
-handle_open_door              0x793   0x7e  Code  Lc  main.o [1]
-handle_setup_password         0x6c7   0xcc  Code  Lc  main.o [1]
-handle_timeout_adjust         0x93f   0x8a  Code  Lc  main.o [1]
+collect_password              0x2a5   0x7c  Code  Lc  main.o [1]
+copy_rx_message               0x335   0x50  Code  Lc  main.o [1]
+exit                         0x14ff    0x4  Code  Gb  exit.o [2]
+handle_change_new             0x88d   0xb6  Code  Lc  main.o [1]
+handle_change_old             0x813   0x74  Code  Lc  main.o [1]
+handle_control_message        0x3d1  0x270  Code  Lc  main.o [1]
+handle_open_door              0x795   0x7e  Code  Lc  main.o [1]
+handle_setup_password         0x6bf   0xd6  Code  Lc  main.o [1]
+handle_timeout_adjust         0x943   0x8a  Code  Lc  main.o [1]
 handle_timeout_adjust::last_secs
                         0x2000'0028    0x1  Data  Lc  main.o [1]
-keymap                       0x1534   0x10  Data  Lc  keypad.o [1]
-main                          0x9c9   0xfa  Code  Gb  main.o [1]
-out                          0x12d1   0x18  Code  Lc  xprintftiny.o [2]
+keymap                       0x1538   0x10  Data  Lc  keypad.o [1]
+main                          0x9cd   0xfa  Code  Gb  main.o [1]
+out                          0x12d5   0x18  Code  Lc  xprintftiny.o [2]
 pui32Stack              0x2000'0030  0x200  Data  Lc  startup_ewarm.o [1]
-pulse                         0xbcf   0x28  Code  Lc  lcd.o [1]
+pulse                         0xbd3   0x28  Code  Lc  lcd.o [1]
 pwd_index               0x2000'002a    0x1  Data  Lc  main.o [1]
 reset_password_buffer         0x28b   0x1a  Code  Lc  main.o [1]
 rx_msg                  0x2000'0018   0x10  Data  Lc  main.o [1]
@@ -327,11 +327,11 @@ rx_ready                0x2000'002c    0x1  Data  Lc  main.o [1]
 rx_temp_buf             0x2000'0008   0x10  Data  Lc  main.o [1]
 rx_temp_index           0x2000'002b    0x1  Data  Lc  main.o [1]
 show_main_menu                0x26d   0x1e  Code  Lc  main.o [1]
-sprintf                      0x115d   0x40  Code  Gb  sprintf.o [2]
+sprintf                      0x1161   0x40  Code  Gb  sprintf.o [2]
 state                   0x2000'0029    0x1  Data  Lc  main.o [1]
-strlen                       0x1409         Code  Gb  strlen.o [4]
-strncmp                      0x123d   0x28  Code  Gb  strncmp.o [2]
-system_init                   0x649   0x7e  Code  Lc  main.o [1]
+strlen                       0x140d         Code  Gb  strlen.o [4]
+strncmp                      0x1241   0x28  Code  Gb  strncmp.o [2]
+system_init                   0x641   0x7e  Code  Lc  main.o [1]
 typed                   0x2000'0000    0x8  Data  Lc  main.o [1]
 
 
@@ -341,7 +341,7 @@ typed                   0x2000'0000    0x8  Data  Lc  main.o [1]
 [4] = rt7M_tl.a
 [5] = shb_l.a
 
-  4'770 bytes of readonly  code memory
+  4'774 bytes of readonly  code memory
   1'052 bytes of readonly  data memory
     559 bytes of readwrite data memory
 
