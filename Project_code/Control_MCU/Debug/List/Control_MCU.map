@@ -1,6 +1,6 @@
 ###############################################################################
 #
-# IAR ELF Linker V9.10.1.308/W64 for ARM                  21/Dec/2025  15:02:02
+# IAR ELF Linker V9.10.1.308/W64 for ARM                  21/Dec/2025  23:19:36
 # Copyright 2007-2021 IAR Systems AB.
 #
 #    Output file  =
@@ -80,28 +80,28 @@ initialize by copy { rw };
   .intvec            const            0x0  0x26c  startup_ewarm.o [1]
                                   - 0x26c  0x26c
 
-"P1":                                      0x934
-  .text              ro code        0x26c  0x35c  main.o [1]
-  .text              ro code        0x5c8   0x9c  buzzer.o [1]
-  .text              ro code        0x664   0x58  utils.o [1]
-  .text              ro code        0x6bc  0x14e  uart.o [1]
-  .text              ro code        0x80a   0x3a  packbits_init_single.o [4]
-  .text              ro code        0x844   0x80  timer.o [1]
-  .text              ro code        0x8c4  0x11c  motor.o [1]
-  .text              ro code        0x9e0   0xd4  eeprom.o [1]
-  .text              ro code        0xab4   0x28  data_init.o [4]
-  .text              ro code        0xadc   0x22  fpinit_M.o [3]
-  .iar.init_table    const          0xb00   0x10  - Linker created -
-  .text              ro code        0xb10   0x1e  startup_ewarm.o [1]
-  .text              ro code        0xb30   0x1c  cstartup_M.o [4]
-  .text              ro code        0xb4c   0x1e  cmain.o [4]
-  .text              ro code        0xb6a    0x4  low_level_init.o [2]
-  .text              ro code        0xb6e    0x4  exit.o [2]
-  .text              ro code        0xb74    0xa  cexit.o [4]
-  .text              ro code        0xb80   0x14  exit.o [5]
-  .rodata            const          0xb94    0x0  packbits_init_single.o [4]
-  Initializer bytes  const          0xb94    0xc  <for P2-1>
-                                  - 0xba0  0x934
+"P1":                                      0x9e4
+  .text              ro code        0x26c  0x400  main.o [1]
+  .text              ro code        0x66c  0x158  uart.o [1]
+  .text              ro code        0x7c4   0x58  utils.o [1]
+  .text              ro code        0x81c   0x80  timer.o [1]
+  .text              ro code        0x89c  0x11c  motor.o [1]
+  .text              ro code        0x9b8   0x9c  buzzer.o [1]
+  .text              ro code        0xa54   0xd4  eeprom.o [1]
+  .text              ro code        0xb28   0x3a  packbits_init_single.o [4]
+  .text              ro code        0xb64   0x28  data_init.o [4]
+  .text              ro code        0xb8c   0x22  fpinit_M.o [3]
+  .iar.init_table    const          0xbb0   0x10  - Linker created -
+  .text              ro code        0xbc0   0x1e  startup_ewarm.o [1]
+  .text              ro code        0xbe0   0x1c  cstartup_M.o [4]
+  .text              ro code        0xbfc   0x1e  cmain.o [4]
+  .text              ro code        0xc1a    0x4  low_level_init.o [2]
+  .text              ro code        0xc1e    0x4  exit.o [2]
+  .text              ro code        0xc24    0xa  cexit.o [4]
+  .text              ro code        0xc30   0x14  exit.o [5]
+  .rodata            const          0xc44    0x0  packbits_init_single.o [4]
+  Initializer bytes  const          0xc44    0xc  <for P2-1>
+                                  - 0xc50  0x9e4
 
 "P2", part 1 of 2:                          0x1a
   P2-1                        0x2000'0000   0x1a  <Init block>
@@ -123,7 +123,7 @@ Unused ranges:
 
          From           To      Size
          ----           --      ----
-        0xba0     0x3'ffff  0x3'f460
+        0xc50     0x3'ffff  0x3'f3b0
   0x2000'001a  0x2000'001b       0x2
   0x2000'021c  0x2000'7fff    0x7de4
 
@@ -136,7 +136,7 @@ Unused ranges:
           -------      ----
 Copy/packbits (__iar_packbits_init_single3)
     1 source range, total size 0xc (46% of destination):
-                0xb94   0xc
+                0xc44   0xc
     1 destination range, total size 0x1a:
           0x2000'0000  0x1a
 
@@ -155,14 +155,14 @@ command line/config:
 D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final version of the project\Project_code\Control_MCU\Debug\Obj: [1]
     buzzer.o                    156
     eeprom.o                    212
-    main.o                      860       12       26
+    main.o                    1'024       12       26
     motor.o                     284
     startup_ewarm.o              30      620      512
     timer.o                     128
-    uart.o                      334
+    uart.o                      344
     utils.o                      88
     -------------------------------------------------
-    Total:                    2'092      632      538
+    Total:                    2'266      632      538
 
 dl7M_tln.a: [2]
     exit.o                        4
@@ -189,10 +189,10 @@ shb_l.a: [5]
     -------------------------------------------------
     Total:                       20
 
-    Gaps                          6        2
+    Gaps                          8        2
     Linker created                        16
 -----------------------------------------------------
-    Grand Total:              2'326      650      538
+    Grand Total:              2'502      650      538
 
 
 *******************************************************************************
@@ -201,71 +201,71 @@ shb_l.a: [5]
 
 Entry                       Address   Size  Type      Object
 -----                       -------   ----  ----      ------
-.iar.init_table$$Base         0xb00          --   Gb  - Linker created -
-.iar.init_table$$Limit        0xb10          --   Gb  - Linker created -
-?main                         0xb4d         Code  Gb  cmain.o [4]
-Buzzer_Init                   0x5c9   0x5e  Code  Gb  buzzer.o [1]
-Buzzer_Off                    0x635    0xe  Code  Gb  buzzer.o [1]
-Buzzer_On                     0x627    0xe  Code  Gb  buzzer.o [1]
-Calculate_Checksum            0x337   0x28  Code  Lc  main.o [1]
-Compare_Password              0x469   0x1c  Code  Gb  main.o [1]
-Delay_Init                    0x665   0x1c  Code  Gb  utils.o [1]
-Delay_ms                      0x6a5   0x18  Code  Gb  utils.o [1]
-Delay_us                      0x681   0x18  Code  Gb  utils.o [1]
-EEPROM_Init                   0x9e1   0x1e  Code  Gb  eeprom.o [1]
-EEPROM_IsReady                0x9ff   0x10  Code  Gb  eeprom.o [1]
-EEPROM_Read                   0xa63   0x3a  Code  Gb  eeprom.o [1]
-EEPROM_Write                  0xa0f   0x54  Code  Gb  eeprom.o [1]
-FaultISR                      0xb2b    0x2  Code  Lc  startup_ewarm.o [1]
-IntDefaultHandler             0xb2d    0x2  Code  Lc  startup_ewarm.o [1]
+.iar.init_table$$Base         0xbb0          --   Gb  - Linker created -
+.iar.init_table$$Limit        0xbc0          --   Gb  - Linker created -
+?main                         0xbfd         Code  Gb  cmain.o [4]
+Buzzer_Init                   0x9b9   0x5e  Code  Gb  buzzer.o [1]
+Buzzer_Off                    0xa25    0xe  Code  Gb  buzzer.o [1]
+Buzzer_On                     0xa17    0xe  Code  Gb  buzzer.o [1]
+Calculate_Checksum            0x2d7   0x28  Code  Lc  main.o [1]
+Compare_Password              0x4e5   0x1c  Code  Lc  main.o [1]
+Delay_Init                    0x7c5   0x1c  Code  Gb  utils.o [1]
+Delay_ms                      0x805   0x18  Code  Gb  utils.o [1]
+Delay_us                      0x7e1   0x18  Code  Gb  utils.o [1]
+EEPROM_Init                   0xa55   0x1e  Code  Gb  eeprom.o [1]
+EEPROM_IsReady                0xa73   0x10  Code  Gb  eeprom.o [1]
+EEPROM_Read                   0xad7   0x3a  Code  Gb  eeprom.o [1]
+EEPROM_Write                  0xa83   0x54  Code  Gb  eeprom.o [1]
+FaultISR                      0xbdb    0x2  Code  Lc  startup_ewarm.o [1]
+IntDefaultHandler             0xbdd    0x2  Code  Lc  startup_ewarm.o [1]
 Load_Config_From_EEPROM
-                              0x35f   0xd2  Code  Gb  main.o [1]
-Motor_Init                    0x8c5   0x96  Code  Gb  motor.o [1]
-Motor_Lock                    0x97d   0x36  Code  Gb  motor.o [1]
-Motor_Unlock                  0x95b   0x22  Code  Gb  motor.o [1]
-NmiSR                         0xb29    0x2  Code  Lc  startup_ewarm.o [1]
-Process_Command               0x485  0x110  Code  Gb  main.o [1]
-Region$$Table$$Base           0xb00          --   Gb  - Linker created -
-Region$$Table$$Limit          0xb10          --   Gb  - Linker created -
-ResetISR                      0xb11   0x14  Code  Gb  startup_ewarm.o [1]
+                              0x3dd   0xbc  Code  Lc  main.o [1]
+Motor_Init                    0x89d   0x96  Code  Gb  motor.o [1]
+Motor_Lock                    0x955   0x36  Code  Gb  motor.o [1]
+Motor_Unlock                  0x933   0x22  Code  Gb  motor.o [1]
+NmiSR                         0xbd9    0x2  Code  Lc  startup_ewarm.o [1]
+Process_Command               0x501  0x12c  Code  Lc  main.o [1]
+Region$$Table$$Base           0xbb0          --   Gb  - Linker created -
+Region$$Table$$Limit          0xbc0          --   Gb  - Linker created -
+ResetISR                      0xbc1   0x14  Code  Gb  startup_ewarm.o [1]
 Save_Password_To_EEPROM
-                              0x431   0x2a  Code  Gb  main.o [1]
-Save_Timeout_To_EEPROM        0x45b    0xe  Code  Gb  main.o [1]
-Send_Error                    0x7fb   0x10  Code  Gb  uart.o [1]
-Send_Lockout                  0x7c1   0x10  Code  Gb  uart.o [1]
-Send_OK                       0x7eb   0x10  Code  Gb  uart.o [1]
-Send_Unlock                   0x7b1   0x10  Code  Gb  uart.o [1]
-Send_WrongPass                0x7d1   0x1a  Code  Gb  uart.o [1]
-Start_Lockout                 0x26d   0x24  Code  Gb  main.o [1]
-System_Init                   0x2f1   0x46  Code  Gb  main.o [1]
-Timer_DelaySec                0x865   0x40  Code  Gb  timer.o [1]
-Timer_Init                    0x845   0x20  Code  Gb  timer.o [1]
-UART2_Handler                 0x291   0x4c  Code  Gb  main.o [1]
-UART_Init                     0x6bd   0x92  Code  Gb  uart.o [1]
-UART_ReceiveByte              0x75f   0x10  Code  Gb  uart.o [1]
-UART_SendByte                 0x74f   0x10  Code  Gb  uart.o [1]
-__cmain                       0xb4d         Code  Gb  cmain.o [4]
-__exit                        0xb81   0x14  Code  Gb  exit.o [5]
-__iar_data_init3              0xab5   0x28  Code  Gb  data_init.o [4]
-__iar_init_vfp                0xadd         Code  Gb  fpinit_M.o [3]
+                              0x499   0x2a  Code  Lc  main.o [1]
+Save_Timeout_To_EEPROM        0x4c3   0x22  Code  Lc  main.o [1]
+Send_Error                    0x7b5   0x10  Code  Gb  uart.o [1]
+Send_Lockout                  0x771   0x10  Code  Gb  uart.o [1]
+Send_OK                       0x7a5   0x10  Code  Gb  uart.o [1]
+Send_Unlock                   0x761   0x10  Code  Gb  uart.o [1]
+Send_WrongPass                0x781   0x24  Code  Gb  uart.o [1]
+Start_Lockout                 0x39f   0x3e  Code  Lc  main.o [1]
+System_Init                   0x301   0x9e  Code  Lc  main.o [1]
+Timer_DelaySec                0x83d   0x40  Code  Gb  timer.o [1]
+Timer_Init                    0x81d   0x20  Code  Gb  timer.o [1]
+UART2_Handler                 0x26d   0x54  Code  Gb  main.o [1]
+UART_Init                     0x66d   0x92  Code  Gb  uart.o [1]
+UART_ReceiveByte              0x70f   0x10  Code  Gb  uart.o [1]
+UART_SendByte                 0x6ff   0x10  Code  Gb  uart.o [1]
+__cmain                       0xbfd         Code  Gb  cmain.o [4]
+__exit                        0xc31   0x14  Code  Gb  exit.o [5]
+__iar_data_init3              0xb65   0x28  Code  Gb  data_init.o [4]
+__iar_init_vfp                0xb8d         Code  Gb  fpinit_M.o [3]
 __iar_packbits_init_single3
-                              0x80b   0x3a  Code  Gb  packbits_init_single.o [4]
-__iar_program_start           0xb31         Code  Gb  cstartup_M.o [4]
-__low_level_init              0xb6b    0x4  Code  Gb  low_level_init.o [2]
+                              0xb29   0x3a  Code  Gb  packbits_init_single.o [4]
+__iar_program_start           0xbe1         Code  Gb  cstartup_M.o [4]
+__low_level_init              0xc1b    0x4  Code  Gb  low_level_init.o [2]
 __vector_table                  0x0  0x26c  Data  Gb  startup_ewarm.o [1]
-_call_main                    0xb59         Code  Gb  cmain.o [4]
-_exit                         0xb75         Code  Gb  cexit.o [4]
+_call_main                    0xc09         Code  Gb  cmain.o [4]
+_exit                         0xc25         Code  Gb  cexit.o [4]
 door_busy               0x2000'0018    0x1  Data  Lc  main.o [1]
-exit                          0xb6f    0x4  Code  Gb  exit.o [2]
+exit                          0xc1f    0x4  Code  Gb  exit.o [2]
 lockout_active          0x2000'0017    0x1  Data  Lc  main.o [1]
-main                          0x2dd   0x14  Code  Gb  main.o [1]
+main                          0x2c1   0x16  Code  Gb  main.o [1]
 pui32Stack              0x2000'001c  0x200  Data  Lc  startup_ewarm.o [1]
 rx_buffer               0x2000'0008    0xc  Data  Lc  main.o [1]
 rx_index                0x2000'0019    0x1  Data  Lc  main.o [1]
-saved_password          0x2000'0000    0x8  Data  Gb  main.o [1]
-system_ready            0x2000'0016    0x1  Data  Gb  main.o [1]
-timeout_sec             0x2000'0014    0x1  Data  Gb  main.o [1]
-wrong_attempts          0x2000'0015    0x1  Data  Gb  main.o [1]
+saved_password          0x2000'0000    0x8  Data  Lc  main.o [1]
+system_ready            0x2000'0016    0x1  Data  Lc  main.o [1]
+timeout_sec             0x2000'0014    0x1  Data  Lc  main.o [1]
+wrong_attempts          0x2000'0015    0x1  Data  Lc  main.o [1]
 
 
 [1] = D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\Final version of the project\Project_code\Control_MCU\Debug\Obj
@@ -274,7 +274,7 @@ wrong_attempts          0x2000'0015    0x1  Data  Gb  main.o [1]
 [4] = rt7M_tl.a
 [5] = shb_l.a
 
-  2'326 bytes of readonly  code memory
+  2'502 bytes of readonly  code memory
     650 bytes of readonly  data memory
     538 bytes of readwrite data memory
 
