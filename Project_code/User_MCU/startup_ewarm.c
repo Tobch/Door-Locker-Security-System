@@ -23,7 +23,7 @@
 //
 //*****************************************************************************
   
-extern void UART3_Handler(void);        
+extern void UART2_Handler(void);         
 
 
 #include <stdint.h>
@@ -161,7 +161,7 @@ __root const uVectorEntry __vector_table [] @ ".intvec" =
     IntDefaultHandler,                      // GPIO Port L
     IntDefaultHandler,                      // SSI2 Rx and Tx
     IntDefaultHandler,                      // SSI3 Rx and Tx
-    UART3_Handler,                          // UART3 Rx and Tx
+    UART2_Handler,                          // UART3 Rx and Tx
     IntDefaultHandler,                      // UART4 Rx and Tx
     IntDefaultHandler,                      // UART5 Rx and Tx
     IntDefaultHandler,                      // UART6 Rx and Tx

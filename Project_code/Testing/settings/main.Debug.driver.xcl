@@ -1,12 +1,20 @@
 "--endian=little" 
 
-"--cpu=Cortex-M3" 
+"--cpu=Cortex-M4" 
 
-"--fpu=None" 
+"--fpu=VFPv4_SP" 
+
+"-p" 
+
+"D:\asu\Fall 2025\CSE211 Introduction to Embedded Systems\application\arm\CONFIG\debugger\TexasInstruments\TM4C123GH6PM.ddf" 
 
 "--semihosting" 
 
-"--multicore_nr_of_cores=1" 
+"--device=TM4C123GH6PM" 
+
+"--drv_interface_speed=500" 
+
+"--drv_interface=SWD" 
 
 
 

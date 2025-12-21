@@ -97225,13 +97225,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@1756@F@collect_password@k",
+    "ID": "c:main.c@2001@F@collect_password@k",
     "What": "Variable",
     "defdec": "Def",
     "display": "k",
     "location": {
       "column": "17",
-      "line": "67",
+      "line": "72",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "k",
@@ -97245,7 +97245,7 @@
     "display": "uint8_t adc_to_timeout(uint16_t)",
     "location": {
       "column": "16",
-      "line": "85",
+      "line": "90",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "adc_to_timeout",
@@ -97253,13 +97253,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@2217@F@adc_to_timeout@v",
+    "ID": "c:main.c@2482@F@adc_to_timeout@v",
     "What": "Variable",
     "defdec": "Def",
     "display": "v",
     "location": {
       "column": "14",
-      "line": "86",
+      "line": "91",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "v",
@@ -97273,7 +97273,7 @@
     "display": "void copy_rx_message(void)",
     "location": {
       "column": "13",
-      "line": "91",
+      "line": "96",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "copy_rx_message",
@@ -97281,27 +97281,27 @@
     "scope": null
   },
   {
-    "ID": "c:@F@UART3_Handler",
+    "ID": "c:@F@UART2_Handler",
     "What": "Function",
     "defdec": "Def",
-    "display": "void UART3_Handler(void)",
+    "display": "void UART2_Handler(void)",
     "location": {
       "column": "6",
-      "line": "101",
+      "line": "106",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
-    "name": "UART3_Handler",
+    "name": "UART2_Handler",
     "origin": "project_file",
     "scope": null
   },
   {
-    "ID": "c:main.c@2712@F@UART3_Handler@b",
+    "ID": "c:main.c@3016@F@UART2_Handler@b",
     "What": "Variable",
     "defdec": "Def",
     "display": "b",
     "location": {
       "column": "13",
-      "line": "102",
+      "line": "107",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "b",
@@ -97315,7 +97315,7 @@
     "display": "void handle_control_message(void)",
     "location": {
       "column": "13",
-      "line": "120",
+      "line": "124",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "handle_control_message",
@@ -97323,13 +97323,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@3259@F@handle_control_message@cmd",
+    "ID": "c:main.c@3607@F@handle_control_message@cmd",
     "What": "Variable",
     "defdec": "Def",
     "display": "cmd",
     "location": {
       "column": "13",
-      "line": "122",
+      "line": "126",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "cmd",
@@ -97337,13 +97337,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@3711@F@handle_control_message@attempt",
+    "ID": "c:main.c@4059@F@handle_control_message@attempt",
     "What": "Variable",
     "defdec": "Def",
     "display": "attempt",
     "location": {
       "column": "25",
-      "line": "138",
+      "line": "142",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "attempt",
@@ -97351,13 +97351,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@3886@F@handle_control_message@buf",
+    "ID": "c:main.c@4234@F@handle_control_message@buf",
     "What": "Variable",
     "defdec": "Def",
     "display": "buf",
     "location": {
       "column": "22",
-      "line": "143",
+      "line": "147",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "buf",
@@ -97365,13 +97365,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@4882@F@handle_control_message@i",
+    "ID": "c:main.c@5230@F@handle_control_message@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "22",
-      "line": "172",
+      "line": "176",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "i",
@@ -97385,7 +97385,7 @@
     "display": "void system_init(void)",
     "location": {
       "column": "13",
-      "line": "237",
+      "line": "241",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "system_init",
@@ -97399,7 +97399,7 @@
     "display": "void handle_setup_password(void)",
     "location": {
       "column": "13",
-      "line": "259",
+      "line": "263",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "handle_setup_password",
@@ -97407,13 +97407,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@7521@F@handle_setup_password@pass1",
+    "ID": "c:main.c@8075@F@handle_setup_password@pass1",
     "What": "Variable",
     "defdec": "Def",
     "display": "pass1",
     "location": {
       "column": "10",
-      "line": "260",
+      "line": "269",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "pass1",
@@ -97421,13 +97421,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@7521@F@handle_setup_password@pass2",
+    "ID": "c:main.c@8075@F@handle_setup_password@pass2",
     "What": "Variable",
     "defdec": "Dec",
     "display": "pass2",
     "location": {
       "column": "20",
-      "line": "260",
+      "line": "269",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "pass2",
@@ -97441,7 +97441,7 @@
     "display": "void handle_open_door(void)",
     "location": {
       "column": "13",
-      "line": "300",
+      "line": "309",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "handle_open_door",
@@ -97449,13 +97449,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@8826@F@handle_open_door@key",
+    "ID": "c:main.c@9380@F@handle_open_door@key",
     "What": "Variable",
     "defdec": "Def",
     "display": "key",
     "location": {
       "column": "13",
-      "line": "301",
+      "line": "310",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "key",
@@ -97469,7 +97469,7 @@
     "display": "void handle_change_old(void)",
     "location": {
       "column": "13",
-      "line": "326",
+      "line": "335",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "handle_change_old",
@@ -97477,13 +97477,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@9651@F@handle_change_old@key",
+    "ID": "c:main.c@10205@F@handle_change_old@key",
     "What": "Variable",
     "defdec": "Def",
     "display": "key",
     "location": {
       "column": "13",
-      "line": "327",
+      "line": "336",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "key",
@@ -97497,7 +97497,7 @@
     "display": "void handle_change_new(void)",
     "location": {
       "column": "13",
-      "line": "351",
+      "line": "360",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "handle_change_new",
@@ -97505,13 +97505,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@10432@F@handle_change_new@pass1",
+    "ID": "c:main.c@10986@F@handle_change_new@pass1",
     "What": "Variable",
     "defdec": "Def",
     "display": "pass1",
     "location": {
       "column": "10",
-      "line": "352",
+      "line": "361",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "pass1",
@@ -97519,13 +97519,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@10432@F@handle_change_new@pass2",
+    "ID": "c:main.c@10986@F@handle_change_new@pass2",
     "What": "Variable",
     "defdec": "Dec",
     "display": "pass2",
     "location": {
       "column": "20",
-      "line": "352",
+      "line": "361",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "pass2",
@@ -97539,7 +97539,7 @@
     "display": "void handle_timeout_adjust(void)",
     "location": {
       "column": "13",
-      "line": "392",
+      "line": "401",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "handle_timeout_adjust",
@@ -97547,13 +97547,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@11752@F@handle_timeout_adjust@last_secs",
+    "ID": "c:main.c@12306@F@handle_timeout_adjust@last_secs",
     "What": "Variable",
     "defdec": "Def",
     "display": "last_secs",
     "location": {
       "column": "20",
-      "line": "393",
+      "line": "402",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "last_secs",
@@ -97561,13 +97561,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@11829@F@handle_timeout_adjust@adc",
+    "ID": "c:main.c@12383@F@handle_timeout_adjust@adc",
     "What": "Variable",
     "defdec": "Def",
     "display": "adc",
     "location": {
       "column": "14",
-      "line": "396",
+      "line": "405",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "adc",
@@ -97575,13 +97575,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@11861@F@handle_timeout_adjust@secs",
+    "ID": "c:main.c@12415@F@handle_timeout_adjust@secs",
     "What": "Variable",
     "defdec": "Def",
     "display": "secs",
     "location": {
       "column": "13",
-      "line": "397",
+      "line": "406",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "secs",
@@ -97589,13 +97589,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@12029@F@handle_timeout_adjust@buf",
+    "ID": "c:main.c@12583@F@handle_timeout_adjust@buf",
     "What": "Variable",
     "defdec": "Def",
     "display": "buf",
     "location": {
       "column": "14",
-      "line": "403",
+      "line": "412",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "buf",
@@ -97603,13 +97603,13 @@
     "scope": null
   },
   {
-    "ID": "c:main.c@12192@F@handle_timeout_adjust@key",
+    "ID": "c:main.c@12746@F@handle_timeout_adjust@key",
     "What": "Variable",
     "defdec": "Def",
     "display": "key",
     "location": {
       "column": "13",
-      "line": "410",
+      "line": "419",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "key",
@@ -97623,7 +97623,7 @@
     "display": "int main(void)",
     "location": {
       "column": "5",
-      "line": "428",
+      "line": "437",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\main.c"
     },
     "name": "main",
@@ -98061,188 +98061,6 @@
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\stdio.h"
     },
     "name": "rename",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@326@macro@_DLIB_PRODUCTS_STRING_H_",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_PRODUCTS_STRING_H_",
-    "location": {
-      "column": "9",
-      "line": "12",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_PRODUCTS_STRING_H_",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@944@macro@_DLIB_STRING_SKIP_INLINE_MEMCHR",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_MEMCHR",
-    "location": {
-      "column": "11",
-      "line": "38",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_MEMCHR",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@987@macro@_DLIB_STRING_SKIP_INLINE_MEMCMP",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_MEMCMP",
-    "location": {
-      "column": "11",
-      "line": "39",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_MEMCMP",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@1030@macro@_DLIB_STRING_SKIP_INLINE_STRCHR",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_STRCHR",
-    "location": {
-      "column": "11",
-      "line": "40",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_STRCHR",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@1073@macro@_DLIB_STRING_SKIP_INLINE_STRCMP",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_STRCMP",
-    "location": {
-      "column": "11",
-      "line": "41",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_STRCMP",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@1116@macro@_DLIB_STRING_SKIP_INLINE_STRLEN",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_STRLEN",
-    "location": {
-      "column": "11",
-      "line": "42",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_STRLEN",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@1159@macro@_DLIB_STRING_SKIP_INLINE_STRNCPY",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_STRNCPY",
-    "location": {
-      "column": "11",
-      "line": "43",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_STRNCPY",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@1356@macro@_DLIB_STRING_SKIP_INLINE_MEMCPY",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_MEMCPY",
-    "location": {
-      "column": "11",
-      "line": "54",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_MEMCPY",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@memcpy",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void * memcpy(void *, const void *, size_t)",
-    "location": {
-      "column": "40",
-      "line": "56",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "memcpy",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@1579@macro@_DLIB_STRING_SKIP_INLINE_MEMMOVE",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_MEMMOVE",
-    "location": {
-      "column": "11",
-      "line": "62",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_MEMMOVE",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@memmove",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void * memmove(void *, const void *, size_t)",
-    "location": {
-      "column": "40",
-      "line": "64",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "memmove",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:DLib_Product_string.h@1805@macro@_DLIB_STRING_SKIP_INLINE_MEMSET",
-    "What": "MacroDef",
-    "defdec": "Def",
-    "display": "_DLIB_STRING_SKIP_INLINE_MEMSET",
-    "location": {
-      "column": "11",
-      "line": "70",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "_DLIB_STRING_SKIP_INLINE_MEMSET",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@memset",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void * memset(void *, int, size_t)",
-    "location": {
-      "column": "37",
-      "line": "72",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
-    },
-    "name": "memset",
     "origin": "system_include",
     "scope": null
   },
@@ -108775,16 +108593,142 @@
     "scope": null
   },
   {
-    "ID": "c:@F@UART3_Handler",
+    "ID": "c:uart.h@24@macro@UART_H",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "UART_H",
+    "location": {
+      "column": "9",
+      "line": "2",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_H",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_Init",
     "What": "Function",
     "defdec": "Dec",
-    "display": "void UART3_Handler(void)",
+    "display": "void UART_Init(uint32_t)",
+    "location": {
+      "column": "6",
+      "line": "4",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_Init",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_Init",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART_Init(uint32_t)",
+    "location": {
+      "column": "6",
+      "line": "4",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_Init",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_SendByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART_SendByte(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "5",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_SendByte",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_SendByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART_SendByte(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "5",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_SendByte",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_ReceiveByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t UART_ReceiveByte(void)",
+    "location": {
+      "column": "9",
+      "line": "6",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_ReceiveByte",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_ReceiveByte",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "uint8_t UART_ReceiveByte(void)",
+    "location": {
+      "column": "9",
+      "line": "6",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_ReceiveByte",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_SendString",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART_SendString(const char *)",
+    "location": {
+      "column": "6",
+      "line": "7",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_SendString",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART_SendString",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART_SendString(const char *)",
+    "location": {
+      "column": "6",
+      "line": "7",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+    },
+    "name": "UART_SendString",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@UART2_Handler",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void UART2_Handler(void)",
     "location": {
       "column": "13",
       "line": "26",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\startup_ewarm.c"
     },
-    "name": "UART3_Handler",
+    "name": "UART2_Handler",
     "origin": "project_file",
     "scope": null
   },
@@ -109029,7 +108973,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@233@macro@CMD_CHK_PASS",
+    "ID": "c:uart_protocol.h@232@macro@CMD_CHK_PASS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "CMD_CHK_PASS",
@@ -109043,7 +108987,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@293@macro@CMD_OPEN_DOOR",
+    "ID": "c:uart_protocol.h@291@macro@CMD_OPEN_DOOR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "CMD_OPEN_DOOR",
@@ -109057,7 +109001,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@352@macro@CMD_SAVE_TIMEOUT",
+    "ID": "c:uart_protocol.h@349@macro@CMD_SAVE_TIMEOUT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "CMD_SAVE_TIMEOUT",
@@ -109071,7 +109015,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@416@macro@CMD_LOCKOUT",
+    "ID": "c:uart_protocol.h@412@macro@CMD_LOCKOUT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "CMD_LOCKOUT",
@@ -109085,7 +109029,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@475@macro@CMD_WRONG_PASS",
+    "ID": "c:uart_protocol.h@470@macro@CMD_WRONG_PASS",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "CMD_WRONG_PASS",
@@ -109099,7 +109043,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@549@macro@CMD_OK",
+    "ID": "c:uart_protocol.h@543@macro@CMD_OK",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "CMD_OK",
@@ -109113,7 +109057,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@612@macro@CMD_ERROR",
+    "ID": "c:uart_protocol.h@605@macro@CMD_ERROR",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "CMD_ERROR",
@@ -109127,7 +109071,7 @@
     "scope": null
   },
   {
-    "ID": "c:uart_protocol.h@671@macro@EOT",
+    "ID": "c:uart_protocol.h@663@macro@EOT",
     "What": "MacroDef",
     "defdec": "Def",
     "display": "EOT",
@@ -109141,380 +109085,478 @@
     "scope": null
   },
   {
-    "ID": "c:@F@Send_CheckPassword",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_CheckPassword(const char *)",
-    "location": {
-      "column": "6",
-      "line": "19",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_CheckPassword",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_CheckPassword",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_CheckPassword(const char *)",
-    "location": {
-      "column": "6",
-      "line": "19",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_CheckPassword",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_SetPassword",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_SetPassword(const char *)",
-    "location": {
-      "column": "6",
-      "line": "20",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_SetPassword",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_SetPassword",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_SetPassword(const char *)",
-    "location": {
-      "column": "6",
-      "line": "20",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_SetPassword",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_SaveTimeout",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_SaveTimeout(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "21",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_SaveTimeout",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_SaveTimeout",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_SaveTimeout(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "21",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_SaveTimeout",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_Unlock",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_Unlock(void)",
-    "location": {
-      "column": "6",
-      "line": "24",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_Unlock",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_Unlock",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_Unlock(void)",
-    "location": {
-      "column": "6",
-      "line": "24",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_Unlock",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_Lockout",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_Lockout(void)",
-    "location": {
-      "column": "6",
-      "line": "25",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_Lockout",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_Lockout",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_Lockout(void)",
-    "location": {
-      "column": "6",
-      "line": "25",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_Lockout",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_WrongPass",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_WrongPass(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "26",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_WrongPass",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_WrongPass",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_WrongPass(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "26",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_WrongPass",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_OK",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_OK(void)",
-    "location": {
-      "column": "6",
-      "line": "27",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_OK",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_OK",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_OK(void)",
-    "location": {
-      "column": "6",
-      "line": "27",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_OK",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_Error",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_Error(void)",
-    "location": {
-      "column": "6",
-      "line": "28",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_Error",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@Send_Error",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void Send_Error(void)",
-    "location": {
-      "column": "6",
-      "line": "28",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
-    },
-    "name": "Send_Error",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@RGB_Init",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void RGB_Init(void)",
-    "location": {
-      "column": "6",
-      "line": "4",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\rgb.c"
-    },
-    "name": "RGB_Init",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@RGB_Set",
-    "What": "Function",
-    "defdec": "Def",
-    "display": "void RGB_Set(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "8",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\rgb.c"
-    },
-    "name": "RGB_Set",
-    "origin": "project_file",
-    "scope": null
-  },
-  {
-    "ID": "c:uart.h@24@macro@UART_H",
+    "ID": "c:uart_protocol.h@782@macro@CMD_ACK",
     "What": "MacroDef",
     "defdec": "Def",
-    "display": "UART_H",
+    "display": "CMD_ACK",
     "location": {
       "column": "9",
-      "line": "2",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+      "line": "19",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
     },
-    "name": "UART_H",
+    "name": "CMD_ACK",
     "origin": "system_include",
     "scope": null
   },
   {
-    "ID": "c:@F@UART_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART_Init(uint32_t)",
-    "location": {
-      "column": "6",
-      "line": "4",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
-    },
-    "name": "UART_Init",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART_Init",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART_Init(uint32_t)",
-    "location": {
-      "column": "6",
-      "line": "4",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
-    },
-    "name": "UART_Init",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART_SendByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART_SendByte(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "5",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
-    },
-    "name": "UART_SendByte",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART_SendByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART_SendByte(uint8_t)",
-    "location": {
-      "column": "6",
-      "line": "5",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
-    },
-    "name": "UART_SendByte",
-    "origin": "system_include",
-    "scope": null
-  },
-  {
-    "ID": "c:@F@UART_ReceiveByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t UART_ReceiveByte(void)",
+    "ID": "c:uart_protocol.h@818@macro@CMD_NACK",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_NACK",
     "location": {
       "column": "9",
-      "line": "6",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+      "line": "20",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
     },
-    "name": "UART_ReceiveByte",
+    "name": "CMD_NACK",
     "origin": "system_include",
     "scope": null
   },
   {
-    "ID": "c:@F@UART_ReceiveByte",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "uint8_t UART_ReceiveByte(void)",
+    "ID": "c:uart_protocol.h@857@macro@CMD_SET_PASSWORD",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_SET_PASSWORD",
     "location": {
       "column": "9",
-      "line": "6",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+      "line": "21",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
     },
-    "name": "UART_ReceiveByte",
+    "name": "CMD_SET_PASSWORD",
     "origin": "system_include",
     "scope": null
   },
   {
-    "ID": "c:@F@UART_SendString",
-    "What": "Function",
-    "defdec": "Dec",
-    "display": "void UART_SendString(const char *)",
+    "ID": "c:uart_protocol.h@899@macro@CMD_CHECK_PASSWORD",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_CHECK_PASSWORD",
     "location": {
-      "column": "6",
-      "line": "7",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+      "column": "9",
+      "line": "22",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
     },
-    "name": "UART_SendString",
+    "name": "CMD_CHECK_PASSWORD",
     "origin": "system_include",
     "scope": null
   },
   {
-    "ID": "c:@F@UART_SendString",
+    "ID": "c:uart_protocol.h@941@macro@CMD_SET_TIMEOUT",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "CMD_SET_TIMEOUT",
+    "location": {
+      "column": "9",
+      "line": "23",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "CMD_SET_TIMEOUT",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_CheckPassword",
     "What": "Function",
     "defdec": "Dec",
-    "display": "void UART_SendString(const char *)",
+    "display": "void Send_CheckPassword(const char *)",
     "location": {
       "column": "6",
-      "line": "7",
-      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.h"
+      "line": "27",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
     },
-    "name": "UART_SendString",
+    "name": "Send_CheckPassword",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_CheckPassword",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_CheckPassword(const char *)",
+    "location": {
+      "column": "6",
+      "line": "27",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_CheckPassword",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_SetPassword",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_SetPassword(const char *)",
+    "location": {
+      "column": "6",
+      "line": "28",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_SetPassword",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_SetPassword",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_SetPassword(const char *)",
+    "location": {
+      "column": "6",
+      "line": "28",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_SetPassword",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_SaveTimeout",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_SaveTimeout(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "29",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_SaveTimeout",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_SaveTimeout",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_SaveTimeout(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "29",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_SaveTimeout",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_Unlock",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_Unlock(void)",
+    "location": {
+      "column": "6",
+      "line": "32",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_Unlock",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_Unlock",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_Unlock(void)",
+    "location": {
+      "column": "6",
+      "line": "32",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_Unlock",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_Lockout",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_Lockout(void)",
+    "location": {
+      "column": "6",
+      "line": "33",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_Lockout",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_Lockout",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_Lockout(void)",
+    "location": {
+      "column": "6",
+      "line": "33",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_Lockout",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_WrongPass",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_WrongPass(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "34",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_WrongPass",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_WrongPass",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_WrongPass(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "34",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_WrongPass",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_OK",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_OK(void)",
+    "location": {
+      "column": "6",
+      "line": "35",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_OK",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_OK",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_OK(void)",
+    "location": {
+      "column": "6",
+      "line": "35",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_OK",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_Error",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_Error(void)",
+    "location": {
+      "column": "6",
+      "line": "36",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_Error",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@Send_Error",
+    "What": "Function",
+    "defdec": "Dec",
+    "display": "void Send_Error(void)",
+    "location": {
+      "column": "6",
+      "line": "36",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart_protocol.h"
+    },
+    "name": "Send_Error",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@326@macro@_DLIB_PRODUCTS_STRING_H_",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_PRODUCTS_STRING_H_",
+    "location": {
+      "column": "9",
+      "line": "12",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_PRODUCTS_STRING_H_",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@944@macro@_DLIB_STRING_SKIP_INLINE_MEMCHR",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_MEMCHR",
+    "location": {
+      "column": "11",
+      "line": "38",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_MEMCHR",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@987@macro@_DLIB_STRING_SKIP_INLINE_MEMCMP",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_MEMCMP",
+    "location": {
+      "column": "11",
+      "line": "39",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_MEMCMP",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@1030@macro@_DLIB_STRING_SKIP_INLINE_STRCHR",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_STRCHR",
+    "location": {
+      "column": "11",
+      "line": "40",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_STRCHR",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@1073@macro@_DLIB_STRING_SKIP_INLINE_STRCMP",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_STRCMP",
+    "location": {
+      "column": "11",
+      "line": "41",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_STRCMP",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@1116@macro@_DLIB_STRING_SKIP_INLINE_STRLEN",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_STRLEN",
+    "location": {
+      "column": "11",
+      "line": "42",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_STRLEN",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@1159@macro@_DLIB_STRING_SKIP_INLINE_STRNCPY",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_STRNCPY",
+    "location": {
+      "column": "11",
+      "line": "43",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_STRNCPY",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@1356@macro@_DLIB_STRING_SKIP_INLINE_MEMCPY",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_MEMCPY",
+    "location": {
+      "column": "11",
+      "line": "54",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_MEMCPY",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@memcpy",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void * memcpy(void *, const void *, size_t)",
+    "location": {
+      "column": "40",
+      "line": "56",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "memcpy",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@1579@macro@_DLIB_STRING_SKIP_INLINE_MEMMOVE",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_MEMMOVE",
+    "location": {
+      "column": "11",
+      "line": "62",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_MEMMOVE",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@memmove",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void * memmove(void *, const void *, size_t)",
+    "location": {
+      "column": "40",
+      "line": "64",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "memmove",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:DLib_Product_string.h@1805@macro@_DLIB_STRING_SKIP_INLINE_MEMSET",
+    "What": "MacroDef",
+    "defdec": "Def",
+    "display": "_DLIB_STRING_SKIP_INLINE_MEMSET",
+    "location": {
+      "column": "11",
+      "line": "70",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "_DLIB_STRING_SKIP_INLINE_MEMSET",
+    "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@memset",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void * memset(void *, int, size_t)",
+    "location": {
+      "column": "37",
+      "line": "72",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\application\\arm\\inc\\c\\DLib_Product_string.h"
+    },
+    "name": "memset",
     "origin": "system_include",
     "scope": null
   },
@@ -109600,6 +109642,34 @@
     },
     "name": "__data_size_t",
     "origin": "system_include",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@RGB_Init",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void RGB_Init(void)",
+    "location": {
+      "column": "6",
+      "line": "4",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\rgb.c"
+    },
+    "name": "RGB_Init",
+    "origin": "project_file",
+    "scope": null
+  },
+  {
+    "ID": "c:@F@RGB_Set",
+    "What": "Function",
+    "defdec": "Def",
+    "display": "void RGB_Set(uint8_t)",
+    "location": {
+      "column": "6",
+      "line": "8",
+      "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\rgb.c"
+    },
+    "name": "RGB_Set",
+    "origin": "project_file",
     "scope": null
   },
   {
@@ -109855,13 +109925,13 @@
     "scope": null
   },
   {
-    "ID": "c:uart.c@503@F@UART_Init@brd",
+    "ID": "c:uart.c@457@F@UART_Init@brd",
     "What": "Variable",
     "defdec": "Def",
     "display": "brd",
     "location": {
       "column": "14",
-      "line": "16",
+      "line": "14",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "brd",
@@ -109875,7 +109945,7 @@
     "display": "void UART_SendByte(uint8_t)",
     "location": {
       "column": "6",
-      "line": "30",
+      "line": "28",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "UART_SendByte",
@@ -109889,7 +109959,7 @@
     "display": "uint8_t UART_ReceiveByte(void)",
     "location": {
       "column": "9",
-      "line": "36",
+      "line": "34",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "UART_ReceiveByte",
@@ -109903,7 +109973,7 @@
     "display": "void UART_SendString(const char *)",
     "location": {
       "column": "6",
-      "line": "42",
+      "line": "40",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "UART_SendString",
@@ -109917,7 +109987,7 @@
     "display": "void Send_CheckPassword(const char *)",
     "location": {
       "column": "6",
-      "line": "48",
+      "line": "46",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_CheckPassword",
@@ -109925,13 +109995,13 @@
     "scope": null
   },
   {
-    "ID": "c:uart.c@1666@F@Send_CheckPassword@i",
+    "ID": "c:uart.c@1618@F@Send_CheckPassword@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "51",
+      "line": "49",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "i",
@@ -109945,7 +110015,7 @@
     "display": "void Send_SetPassword(const char *)",
     "location": {
       "column": "6",
-      "line": "55",
+      "line": "53",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_SetPassword",
@@ -109953,13 +110023,13 @@
     "scope": null
   },
   {
-    "ID": "c:uart.c@1863@F@Send_SetPassword@i",
+    "ID": "c:uart.c@1815@F@Send_SetPassword@i",
     "What": "Variable",
     "defdec": "Def",
     "display": "i",
     "location": {
       "column": "14",
-      "line": "58",
+      "line": "56",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "i",
@@ -109973,7 +110043,7 @@
     "display": "void Send_SaveTimeout(uint8_t)",
     "location": {
       "column": "6",
-      "line": "62",
+      "line": "60",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_SaveTimeout",
@@ -109987,7 +110057,7 @@
     "display": "void Send_Unlock(void)",
     "location": {
       "column": "6",
-      "line": "69",
+      "line": "67",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_Unlock",
@@ -110001,7 +110071,7 @@
     "display": "void Send_Lockout(void)",
     "location": {
       "column": "6",
-      "line": "70",
+      "line": "68",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_Lockout",
@@ -110015,7 +110085,7 @@
     "display": "void Send_WrongPass(uint8_t)",
     "location": {
       "column": "6",
-      "line": "71",
+      "line": "69",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_WrongPass",
@@ -110029,7 +110099,7 @@
     "display": "void Send_OK(void)",
     "location": {
       "column": "6",
-      "line": "72",
+      "line": "70",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_OK",
@@ -110043,7 +110113,7 @@
     "display": "void Send_Error(void)",
     "location": {
       "column": "6",
-      "line": "73",
+      "line": "71",
       "path": "D:\\asu\\Fall 2025\\CSE211 Introduction to Embedded Systems\\Final version of the project\\Project_code\\User_MCU\\uart.c"
     },
     "name": "Send_Error",

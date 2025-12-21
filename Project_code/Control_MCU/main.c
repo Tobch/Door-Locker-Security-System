@@ -1,88 +1,74 @@
 #include "tm4c123gh6pm.h"
 #include <stdint.h>
 #include <stdbool.h>
+#include <string.h>
 #include "uart.h"
 #include "uart_protocol.h"
 #include "timer.h"
 #include "motor.h"
 #include "buzzer.h"
 #include "eeprom.h"
-// ==================== EEPROM Addresses ====================
+#include "utils.h"
+
+/* ====== EEPROM Addresses ====== */
 #define PASS_ADDR 0x000
-#define PASS_CHECKSUM 0x005 // Checksum byte
+#define PASS_CHECKSUM 0x005
 #define TIMEOUT_ADDR 0x008
-#define LOCKOUT_TIME_ADDR 0x00C
-// ==================== Global Variables ====================
-uint8_t saved_password[5] = {1,2,3,4,5}; // Default password
-uint8_t timeout_sec = 15; // Default 15 sec
-uint8_t wrong_attempts = 0;
-bool system_ready = false;
+
+/* ====== Global Variables ====== */
+static uint8_t saved_password[5] = {1, 2, 3, 4, 5}; // Default password
+static uint8_t timeout_sec = 15; // Default 15 seconds
+static uint8_t wrong_attempts = 0;
+static bool system_ready = false;
 static volatile bool lockout_active = false;
-// REVISED: Added busy flag for door operations
 static volatile bool door_busy = false;
-void Start_Lockout(void) {
-    lockout_active = true;
-    Buzzer_On(); // REVISED: Continuous alarm
-    Delay_ms(60000); // 60 sec lockout
-    Buzzer_Off();
-    lockout_active = false;
-}
-// ==================== Function Prototypes ====================
-void System_Init(void);
-void Load_Config_From_EEPROM(void);
-void Save_Password_To_EEPROM(const uint8_t* pw);
-void Save_Timeout_To_EEPROM(uint8_t sec);
-bool Compare_Password(const uint8_t* entered);
-void Process_Command(void);
-// ==================== UART RX Buffer ====================
+
+/* ====== UART RX Buffer ====== */
 #define RX_BUF_SIZE 10
 static uint8_t rx_buffer[RX_BUF_SIZE];
 static uint8_t rx_index = 0;
-// ==================== UART0 Interrupt Handler ====================
-void UART3_Handler(void)
+
+/* ====== Function Prototypes ====== */
+static void System_Init(void);
+static void Load_Config_From_EEPROM(void);
+static void Save_Password_To_EEPROM(const uint8_t* pw);
+static void Save_Timeout_To_EEPROM(uint8_t sec);
+static bool Compare_Password(const uint8_t* entered);
+static void Process_Command(void);
+static void Start_Lockout(void);
+static uint8_t Calculate_Checksum(const uint8_t *data, uint8_t len);
+
+/* ====== UART2 Interrupt Handler ====== */
+void UART2_Handler(void)
 {
     uint8_t byte = UART_ReceiveByte();
-    if (byte == EOT) // End of transmission
-    {
-        if (rx_index > 0)
+    
+    if (byte == EOT) {
+        // End of transmission - process command
+        if (rx_index > 0) {
             Process_Command();
+        }
         rx_index = 0;
-    }
-    else if (rx_index < RX_BUF_SIZE - 1)
-    {
+    } else if (rx_index < RX_BUF_SIZE - 1) {
         rx_buffer[rx_index++] = byte;
     }
-    UART3_ICR_R = 0x10; // Clear RX interrupt
+    
+    UART2_ICR_R = 0x10; // Clear RX interrupt
 }
-// ==================== Main ====================
+
+/* ====== Main Function ====== */
 int main(void)
 {
     System_Init();
     Load_Config_From_EEPROM();
     system_ready = true;
-    while (1)
-    {
-        // Everything is interrupt-driven – just wait
+    
+    while (1) {
         __asm(" WFI"); // Wait For Interrupt
     }
 }
-// ==================== Initialization ====================
-void System_Init(void)
-{
-    SYSCTL_RCGCPWM_R |= 0x01;
-    // Clock = 16 MHz (default)
-    UART_Init(9600); // or 115200
-    Timer_Init(); // For delays
-    Motor_Init();
-    Buzzer_Init();
-    Delay_Init();
-    EEPROM_Init(); // REVISED: Added here to enable EEPROM clock
-    // Enable UART0 interrupt
-    UART3_IM_R |= 0x10; // RX interrupt mask
-    // NVIC_ST_CTRL_R |= 0x02;
-    NVIC_EN1_R |= (1 << 27); // Enable UART3 interrupt (IRQ23)
-    __asm(" CPSIE I"); // Global interrupt enable, __asm() used to embedd assembly
-}
+
+/* ====== Checksum Calculation ====== */
 static uint8_t Calculate_Checksum(const uint8_t *data, uint8_t len) {
     uint8_t checksum = 0;
     for (uint8_t i = 0; i < len; i++) {
@@ -91,135 +77,221 @@ static uint8_t Calculate_Checksum(const uint8_t *data, uint8_t len) {
     }
     return checksum;
 }
-// ==================== Load/Save EEPROM ====================
-void Load_Config_From_EEPROM(void) {
+
+/* ====== System Initialization ====== */
+static void System_Init(void)
+{
+    // Enable clocks for required peripherals
+    SYSCTL_RCGCGPIO_R |= 0x02; // Enable GPIO Port B
+    SYSCTL_RCGCGPIO_R |= 0x08; // Enable GPIO Port D
+    SYSCTL_RCGCPWM_R |= 0x01;  // Enable PWM0
+    SYSCTL_RCGCTIMER_R |= 0x01; // Enable Timer0
+    
+    // Wait for clocks to be ready
+    while ((SYSCTL_PRGPIO_R & 0x02) == 0);
+    while ((SYSCTL_PRGPIO_R & 0x08) == 0);
+    
+    // Initialize peripherals
+    Delay_Init();
+    UART_Init(9600);
+    Timer_Init();
+    Motor_Init();
+    Buzzer_Init();
+    EEPROM_Init();
+    
+    // Enable UART RX interrupt
+    UART2_IM_R |= 0x10; // Enable RX interrupt (RXIM)
+    
+    // Set priority for UART2 interrupt (priority 2)
+    NVIC_PRI12_R = (NVIC_PRI12_R & 0xFF00FFFF) | (2 << 21);
+    
+    // Enable UART2 interrupt (IRQ 49 = bit 17 in NVIC_EN1)
+    NVIC_EN1_R |= (1 << 17);
+    
+    // Enable global interrupts
+    __asm(" CPSIE I");
+}
+
+/* ====== Lockout Function ====== */
+static void Start_Lockout(void) {
+    lockout_active = true;
+    Buzzer_On(); // Continuous alarm during lockout
+    
+    // Flash buzzer for 60 seconds (more audible)
+    for (int i = 0; i < 60; i++) {
+        Buzzer_On();
+        Delay_ms(900);
+        Buzzer_Off();
+        Delay_ms(100);
+    }
+    
+    Buzzer_Off();
+    lockout_active = false;
+    wrong_attempts = 0; // Reset attempts after lockout
+}
+
+/* ====== EEPROM Functions ====== */
+static void Load_Config_From_EEPROM(void) {
     uint32_t temp;
     uint8_t stored_password[5];
-   
-    // Read password
+    bool valid = true;
+    
+    // Read password from EEPROM
     for (int i = 0; i < 5; i++) {
         if (EEPROM_Read(PASS_ADDR + i, &temp) != EEPROM_OK) {
-            // Use defaults
-            for (int j = 0; j < 5; j++) saved_password[j] = j + 1;
-            timeout_sec = 15;
-            Save_Password_To_EEPROM(saved_password);
-            return;
+            valid = false;
+            break;
         }
         stored_password[i] = (uint8_t)temp;
     }
-   
-    // Read and verify checksum
-    uint8_t stored_checksum;
-    if (EEPROM_Read(PASS_CHECKSUM, &temp) != EEPROM_OK) {
-        // Invalid, use defaults
-        for (int j = 0; j < 5; j++) saved_password[j] = j + 1;
-        timeout_sec = 15;
+    
+    if (valid) {
+        // Read checksum
+        if (EEPROM_Read(PASS_CHECKSUM, &temp) != EEPROM_OK) {
+            valid = false;
+        } else {
+            uint8_t stored_checksum = (uint8_t)temp;
+            if (Calculate_Checksum(stored_password, 5) != stored_checksum) {
+                valid = false;
+            }
+        }
+    }
+    
+    if (!valid) {
+        // Use default password and save it
+        for (int i = 0; i < 5; i++) {
+            saved_password[i] = i + 1;
+        }
         Save_Password_To_EEPROM(saved_password);
-        return;
+    } else {
+        // Copy valid password
+        for (int i = 0; i < 5; i++) {
+            saved_password[i] = stored_password[i];
+        }
     }
-    stored_checksum = (uint8_t)temp;
-   
-    // Verify checksum
-    if (Calculate_Checksum(stored_password, 5) != stored_checksum) {
-        // Checksum failed, use defaults
-        for (int j = 0; j < 5; j++) saved_password[j] = j + 1;
-        timeout_sec = 15;
-        Save_Password_To_EEPROM(saved_password);
-        return;
-    }
-   
-    // Valid, copy to saved_password
-    for (int i = 0; i < 5; i++) {
-        saved_password[i] = stored_password[i];
-    }
-   
+    
     // Load timeout
     if (EEPROM_Read(TIMEOUT_ADDR, &temp) == EEPROM_OK) {
         timeout_sec = (uint8_t)temp;
-        if (timeout_sec < 5 || timeout_sec > 60) timeout_sec = 15;
+        if (timeout_sec < 5) timeout_sec = 5;
+        if (timeout_sec > 30) timeout_sec = 30; // Project spec: 5-30 seconds
     } else {
         timeout_sec = 15;
+        Save_Timeout_To_EEPROM(timeout_sec);
     }
 }
-void Save_Password_To_EEPROM(const uint8_t* pw) {
-    // REVISED: No init here (done in System_Init)
-    // Save password bytes
+
+static void Save_Password_To_EEPROM(const uint8_t* pw) {
     for (int i = 0; i < 5; i++) {
         EEPROM_Write(PASS_ADDR + i, pw[i]);
     }
+    
     // Save checksum
     uint8_t checksum = Calculate_Checksum(pw, 5);
     EEPROM_Write(PASS_CHECKSUM, checksum);
 }
-void Save_Timeout_To_EEPROM(uint8_t sec)
-{
-    // REVISED: No init here
+
+static void Save_Timeout_To_EEPROM(uint8_t sec) {
+    // Ensure valid range
+    if (sec < 5) sec = 5;
+    if (sec > 30) sec = 30;
     EEPROM_Write(TIMEOUT_ADDR, sec);
 }
-// ==================== Password Compare ====================
-bool Compare_Password(const uint8_t* entered)
-{
-    for (int i = 0; i < 5; i++)
+
+/* ====== Password Comparison ====== */
+static bool Compare_Password(const uint8_t* entered) {
+    for (int i = 0; i < 5; i++) {
         if (entered[i] != saved_password[i])
             return false;
+    }
     return true;
 }
-// ==================== Process Incoming Command ====================
-void Process_Command(void)
-{
+
+/* ====== Process Incoming Commands ====== */
+static void Process_Command(void) {
     if (rx_index == 0) return;
-    // REVISED: Fixed to use lockout_active directly (removed Is_Lockout_Active)
-    if (lockout_active || door_busy){
-        Send_Error(); // Or specific lockout message
+    
+    // Check system state
+    if (!system_ready) {
+        Send_Error();
         return;
     }
+    
+    if (lockout_active || door_busy) {
+        Send_Error();
+        return;
+    }
+    
     uint8_t cmd = rx_buffer[0];
-    switch (cmd)
-    {
+    
+    switch (cmd) {
         case CMD_SET_PASS:
-            if (rx_index == 6)
-            {
-                for (int i = 0; i < 5; i++) saved_password[i] = rx_buffer[i+1];
+            if (rx_index == 6) { // CMD + 5 bytes + EOT
+                // Extract password bytes (they're sent as 0-9, not ASCII)
+                uint8_t new_password[5];
+                for (int i = 0; i < 5; i++) {
+                    new_password[i] = rx_buffer[i + 1];
+                }
+                
+                // Save new password
+                for (int i = 0; i < 5; i++) {
+                    saved_password[i] = new_password[i];
+                }
                 Save_Password_To_EEPROM(saved_password);
                 Send_OK();
+            } else {
+                Send_Error();
             }
             break;
+            
         case CMD_CHK_PASS:
-            if (rx_index == 6)
-            {
-                door_busy = true; // REVISED: Set busy during operation
-                if (Compare_Password(&rx_buffer[1]))
-                {
-                    wrong_attempts = 0;
-                    Motor_Unlock();
-                    Timer_DelaySec(timeout_sec);
-                    Motor_Lock();
-                    Send_Unlock();
+            if (rx_index == 6) {
+                door_busy = true;
+                
+                uint8_t entered_password[5];
+                for (int i = 0; i < 5; i++) {
+                    entered_password[i] = rx_buffer[i + 1];
                 }
-                else
-                {
+                
+                if (Compare_Password(entered_password)) {
+                    wrong_attempts = 0;
+                    
+                    // Unlock door
+                    Motor_Unlock();
+                    
+                    // Wait for timeout period
+                    Timer_DelaySec(timeout_sec);
+                    
+                    // Relock door
+                    Motor_Lock();
+                    
+                    Send_Unlock();
+                } else {
                     wrong_attempts++;
                     Send_WrongPass(wrong_attempts);
-                    if (wrong_attempts >= 3)
-                    {
-                        wrong_attempts = 0;
+                    
+                    if (wrong_attempts >= 3) {
                         Send_Lockout();
                         Start_Lockout();
+                        wrong_attempts = 0;
                     }
                 }
-                door_busy = false; // REVISED: Clear busy
+                door_busy = false;
+            } else {
+                Send_Error();
             }
             break;
+            
         case CMD_SAVE_TIMEOUT:
-            if (rx_index == 2)
-            {
+            if (rx_index == 2) { // CMD + 1 byte + EOT
                 timeout_sec = rx_buffer[1];
-                if (timeout_sec < 5) timeout_sec = 5;
-                if (timeout_sec > 60) timeout_sec = 60;
                 Save_Timeout_To_EEPROM(timeout_sec);
                 Send_OK();
+            } else {
+                Send_Error();
             }
             break;
+            
         default:
             Send_Error();
             break;
