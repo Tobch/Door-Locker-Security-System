@@ -34,4 +34,3 @@ void Delay_ms(uint32_t ms) {
     for (uint32_t i = 0; i < ms; ++i) {
         Delay_us(1000);
     }
-}

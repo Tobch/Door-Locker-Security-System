@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <workspace>
     <project>
-        <path>$WS_DIR$\..\Control_MCU\Control_MCU.ewp</path>
+        <path>$WS_DIR$\Control_MCU\Control_MCU.ewp</path>
     </project>
     <project>
         <path>$WS_DIR$\Testing\main.ewp</path>
